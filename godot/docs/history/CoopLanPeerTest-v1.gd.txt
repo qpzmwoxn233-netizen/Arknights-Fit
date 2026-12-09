@@ -1,0 +1,162 @@
+extends SceneTree
+
+const Adapter := preload("res://Scripts/CoopLan.gd")
+var lan: Adapter
+var role := ""
+var ip := ""
+var udp := 24931
+var failure := ""
+var final_printed := false
+var disconnected := false
+var rejoined := false
+var submitted := false
+var deadline := 0
+var seeded_attack := false
+var valid_second := false
+var bad_actor := false
+var hits := 0
+
+func _initialize() -> void:
+	call_deferred("_run")
+
+func _run() -> void:
+	var args := OS.get_cmdline_user_args()
+	role = args[0]
+	ip = args[1]
+	udp = int(args[2])
+	deadline = Time.get_ticks_msec() + 30000
+	lan = Adapter.new()
+	lan.name = "LanSmoke"
+	root.add_child(lan)
+	lan.notice.connect(_notice)
+	lan.updated.connect(_updated)
+	lan.combat.connect(func(event): hits += int(event.kind == "hit"))
+	if role == "host":
+		var reason := lan.host(ip,udp,"网络回归","Host",4,0)
+		if reason != "":
+			_end(reason)
+			return
+		var other := Adapter.new()
+		other.name = "OccupiedPort"
+		root.add_child(other)
+		if other.host(ip,udp,"Invalid","Host",4,0) == "":
+			_end("duplicate bind unexpectedly succeeded")
+			return
+		other.queue_free()
+		print("HOST_BOUND occupied address blocked ",ip,":",udp)
+	elif role == "badip":
+		_end("" if lan.join("999.01.22.1",udp,role) != "" else "invalid IP accepted")
+		return
+	else:
+		if role == "wrong":
+			lan.protocol += 1
+		var err := lan.join(ip,udp,role)
+		if err != "":
+			_end(err)
+			return
+	while Time.get_ticks_msec() <= deadline:
+		await create_timer(0.08).timeout
+		if role == "host" and lan.session.stage == "lobby" and lan.session.seats.size() == 4 and Time.get_ticks_msec() + 23000 >= deadline:
+			lan.send("start",{"level":0,"difficulty":"easy","seed":174})
+		if role == "returning" and disconnected and not rejoined and lan.state == "disconnected" and Time.get_ticks_msec() + 21000 >= deadline:
+			var err := lan.join(ip,udp,role,true)
+			if err != "":
+				_end(err)
+				return
+		if role == "host" and lan.session.stage == "planning" and lan.session.game.round >= 2 and not final_printed:
+			final_printed = true
+			await create_timer(1.4).timeout
+			_end("")
+			return
+	_end("timeout in " + role + " state " + lan.state)
+
+func _updated(view: Dictionary) -> void:
+	if role == "host":
+		if view.stage == "setup":
+			lan.send.call_deferred("deploy",{"keys":view.setup.slice(0,2).map(func(c):return c.key)})
+		if view.stage == "planning" and view.round == 1 and not seeded_attack:
+			seeded_attack = true
+			var g := lan.session.game
+			var actor: Dictionary = g.frontline_roles()[0]
+			var suit: String = actor.def.suit
+			var enemy: Dictionary = g.spawn_enemy("slug",actor.pos)
+			enemy.hp = 1
+			g.hand = [Game.make_card({"r":5,"suit":suit}),Game.make_card({"r":6,"suit":suit})]
+			g.discard = [Game.make_card({"r":5,"suit":suit})]
+			var plan := {"card":g.hand[0].id,"steps":[{"actor":actor.key,"kind":"attack","target":enemy.uid}]}
+			lan.send.call_deferred("submit",plan)
+			lan.send.call_deferred("ready",{"value":true})
+		if view.stage == "planning" and view.round == 1 and lan.session.can_lock() and rejoined:
+			lan.send.call_deferred("lock",{"force":false})
+		if view.seats.values().any(func(s):return not s.online):
+			print("HOST_SAW_DISCONNECT")
+		if view.stage == "planning" and view.round == 1 and view.seats.values().any(func(s):return s.name == "returning" and s.until > 0 and s.online):
+			rejoined = true
+			if lan.session.can_lock():
+				lan.send.call_deferred("lock",{"force":false})
+		if view.stage == "planning" and view.get("round",0) == 2:
+			print("HOST_STATE ",view.core_hp," ",view.won," ",view.last_queue.map(func(p):return p.state)," ",lan.session.enemy_rounds)
+			if view.last_queue.map(func(p):return p.state) != ["已结算", "作废"] or lan.session.enemy_rounds != 1 or hits != 1:
+				_end("authoritative result differs")
+		return
+	if lan.state != "connected":
+		return
+	if view.stage == "planning" and view.round == 1:
+		if role == "returning" and not disconnected:
+			disconnected = true
+			_suspend.call_deferred()
+			return
+		if role == "returning" and disconnected and not rejoined:
+			rejoined = true
+			print("CLIENT_REJOINED ",lan.slot)
+		if not submitted and (role != "guest-a" or (view.hand.size() == 2 and view.queue.size() == 1 and view.enemies.size() == 1)):
+			submitted = true
+			_submit.call_deferred()
+	if view.stage == "planning" and view.get("round",0) == 2:
+		print("CLIENT_STATE ",view.core_hp," ",view.won," ",view.last_queue.map(func(p):return p.state))
+		if not final_printed:
+			if view.last_queue.map(func(p):return p.state) != ["已结算", "作废"] or hits != 1 or (role == "guest-a" and not bad_actor):
+				_end("client result, validation or hit event differs")
+				return
+			final_printed = true
+
+func _submit() -> void:
+	if role == "guest-a":
+		var hand: Array = lan.view.hand
+		if hand.size() == 2:
+			var card: Dictionary = hand[1]
+			var units: Array = lan.view.units
+			var enemies: Array = lan.view.enemies
+			if not units.is_empty() and not enemies.is_empty():
+				lan.send("submit",{"card":card.id,"steps":[{"actor":"invalid","kind":"attack","target":enemies.back().uid}]})
+				var e: Dictionary = enemies.back()
+				var actor: String = lan.view.queue[0].steps[0].actor
+				lan.send("submit",{"card":card.id,"steps":[{"actor":actor,"kind":"attack","target":e.uid}, {"actor":actor,"kind":"attack","target":e.uid}]})
+				lan.send("submit",{"card":card.id,"steps":[{"actor":actor,"kind":"attack","target":e.uid}]})
+	lan.send("ready",{"value":true})
+
+func _suspend() -> void:
+	lan.peer.disconnect_peer(1,false)
+	await create_timer(0.22).timeout
+	if lan.state == "connected":
+		lan._failed("模拟断开")
+
+func _notice(message: String) -> void:
+	print("NOTICE ",role," ",message)
+	if message.contains("不在该牌") or message.contains("角色不存在"):
+		bad_actor = true
+	if role == "wrong":
+		_end("" if message.contains("版本") else message)
+	elif role == "fifth":
+		_end("" if message.contains("房间已满") else message)
+	elif lan.state == "disconnected" and final_printed:
+		_end("")
+
+func _end(message: String) -> void:
+	if message != "":
+		printerr("FAIL ",role," ",message)
+	else:
+		print("LAN PASS ",role)
+	if is_instance_valid(lan):
+		lan.close.call_deferred()
+	quit.call_deferred(int(not message.is_empty()))

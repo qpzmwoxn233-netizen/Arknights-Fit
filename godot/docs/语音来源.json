@@ -1,0 +1,324 @@
+{
+  "melan": {
+    "operator": "玫兰莎",
+    "page": "https://prts.wiki/w/%E7%8E%AB%E5%85%B0%E8%8E%8E/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "clips": {
+      "select": {
+        "file": "melan_select_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_208_melan/cn_021.mp3"
+      },
+      "deploy": {
+        "file": "melan_deploy_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_208_melan/cn_023.mp3"
+      },
+      "attack": {
+        "file": "melan_attack_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_208_melan/cn_025.mp3"
+      }
+    }
+  },
+  "kroos": {
+    "operator": "克洛丝",
+    "page": "https://prts.wiki/w/%E5%85%8B%E6%B4%9B%E4%B8%9D/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "clips": {
+      "select": {
+        "file": "kroos_select_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_124_kroos/cn_021.mp3"
+      },
+      "deploy": {
+        "file": "kroos_deploy_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_124_kroos/cn_023.mp3"
+      },
+      "attack": {
+        "file": "kroos_attack_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_124_kroos/cn_025.mp3"
+      }
+    }
+  },
+  "fang": {
+    "operator": "芬",
+    "page": "https://prts.wiki/w/%E8%8A%AC/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "clips": {
+      "select": {
+        "file": "fang_select_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_123_fang/cn_021.mp3"
+      },
+      "deploy": {
+        "file": "fang_deploy_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_123_fang/cn_023.mp3"
+      },
+      "attack": {
+        "file": "fang_attack_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_123_fang/cn_025.mp3"
+      }
+    }
+  },
+  "hibisc": {
+    "operator": "芙蓉",
+    "page": "https://prts.wiki/w/%E8%8A%99%E8%93%89/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "clips": {
+      "select": {
+        "file": "hibisc_select_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_120_hibisc/cn_021.mp3"
+      },
+      "deploy": {
+        "file": "hibisc_deploy_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_120_hibisc/cn_023.mp3"
+      },
+      "attack": {
+        "file": "hibisc_attack_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_120_hibisc/cn_025.mp3"
+      }
+    }
+  },
+  "rope": {
+    "operator": "暗索",
+    "page": "https://prts.wiki/w/%E6%9A%97%E7%B4%A2/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "clips": {
+      "select": {
+        "file": "rope_select_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_236_rope/cn_021.mp3"
+      },
+      "deploy": {
+        "file": "rope_deploy_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_236_rope/cn_023.mp3"
+      },
+      "attack": {
+        "file": "rope_attack_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_236_rope/cn_025.mp3"
+      }
+    }
+  },
+  "glaze": {
+    "operator": "安比尔",
+    "page": "https://prts.wiki/w/%E5%AE%89%E6%AF%94%E5%B0%94/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "clips": {
+      "select": {
+        "file": "glaze_select_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_302_glaze/cn_021.mp3"
+      },
+      "deploy": {
+        "file": "glaze_deploy_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_302_glaze/cn_023.mp3"
+      },
+      "attack": {
+        "file": "glaze_attack_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_302_glaze/cn_025.mp3"
+      }
+    }
+  },
+  "greyy": {
+    "operator": "格雷伊",
+    "page": "https://prts.wiki/w/%E6%A0%BC%E9%9B%B7%E4%BC%8A/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "clips": {
+      "select": {
+        "file": "greyy_select_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_253_greyy/cn_021.mp3"
+      },
+      "deploy": {
+        "file": "greyy_deploy_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_253_greyy/cn_023.mp3"
+      },
+      "attack": {
+        "file": "greyy_attack_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_253_greyy/cn_025.mp3"
+      }
+    }
+  },
+  "snakek": {
+    "operator": "蛇屠箱",
+    "page": "https://prts.wiki/w/%E8%9B%87%E5%B1%A0%E7%AE%B1/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "clips": {
+      "select": {
+        "file": "snakek_select_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_150_snakek/cn_021.mp3"
+      },
+      "deploy": {
+        "file": "snakek_deploy_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_150_snakek/cn_023.mp3"
+      },
+      "attack": {
+        "file": "snakek_attack_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_150_snakek/cn_025.mp3"
+      }
+    }
+  },
+  "chen": {
+    "operator": "陈",
+    "page": "https://prts.wiki/w/%E9%99%88/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "clips": {
+      "select": {
+        "file": "chen_select_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_010_chen/cn_021.mp3"
+      },
+      "deploy": {
+        "file": "chen_deploy_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_010_chen/cn_023.mp3"
+      },
+      "attack": {
+        "file": "chen_attack_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_010_chen/cn_025.mp3"
+      }
+    }
+  },
+  "kaleido": {
+    "operator": "镜匠",
+    "page": "https://prts.wiki/w/%E9%95%9C%E5%8C%A0/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "clips": {
+      "select": {
+        "file": "kaleido_select_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4169_caledo/cn_021.mp3"
+      },
+      "deploy": {
+        "file": "kaleido_deploy_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4169_caledo/cn_023.mp3"
+      },
+      "attack": {
+        "file": "kaleido_attack_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4169_caledo/cn_025.mp3"
+      }
+    }
+  },
+  "yanyou": {
+    "operator": "炎佑",
+    "provenance": "本地中文语音合成占位，非明日方舟官方原声",
+    "clips": {
+      "select": {
+        "file": "yanyou_select_1.ogg",
+        "source": "本项目本地合成"
+      },
+      "deploy": {
+        "file": "yanyou_deploy_1.ogg",
+        "source": "本项目本地合成"
+      },
+      "attack": {
+        "file": "yanyou_attack_1.ogg",
+        "source": "本项目本地合成"
+      }
+    }
+  },
+  "folivo": {
+    "operator": "稀音",
+    "page": "https://prts.wiki/w/%E7%A8%80%E9%9F%B3/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "clips": {
+      "select": {
+        "file": "folivo_select_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_336_folivo/cn_021.mp3"
+      },
+      "deploy": {
+        "file": "folivo_deploy_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_336_folivo/cn_023.mp3"
+      },
+      "attack": {
+        "file": "folivo_attack_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_336_folivo/cn_025.mp3"
+      }
+    }
+  },
+  "makiri": {
+    "operator": "松桐",
+    "page": "https://prts.wiki/w/%E6%9D%BE%E6%A1%90/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "clips": {
+      "select": {
+        "file": "makiri_select_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4199_makiri/cn_021.mp3"
+      },
+      "deploy": {
+        "file": "makiri_deploy_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4199_makiri/cn_023.mp3"
+      },
+      "attack": {
+        "file": "makiri_attack_10.ogg",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4199_makiri/cn_025.mp3"
+      }
+    }
+  },
+  "platinum": {
+    "operator": "白金",
+    "operator_id": "char_204_platnm",
+    "page": "https://prts.wiki/w/%E7%99%BD%E9%87%91/语音记录",
+    "language": "普通话",
+    "clips": {
+      "select": {
+        "file": "platinum_select_10.ogg",
+        "original_file": "CN_021.wav",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_204_platnm/cn_021.mp3",
+        "use": "选中干员1",
+        "source_sha256": "a24a7e7137c34855bb8e0a10e184a344aafd9650d9a982c92f79f67fbfa62e4e",
+        "import_sha256": "d63f284e79380ae0b52da626e1bb4b6b0892ef315433cf486338b78895653d83",
+        "distribution": "private_test_only"
+      },
+      "deploy": {
+        "file": "platinum_deploy_10.ogg",
+        "original_file": "CN_023.wav",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_204_platnm/cn_023.mp3",
+        "use": "部署1",
+        "source_sha256": "2d993ed4de05d77ee9ff006f55dc4bd3b88fa179dd6f1271bfb38d3167c4258f",
+        "import_sha256": "4296a7c1a416d558677c1083449fa20db1783d00c62ba88f762c202270c77141",
+        "distribution": "private_test_only"
+      },
+      "attack": {
+        "file": "platinum_attack_10.ogg",
+        "original_file": "CN_025.wav",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_204_platnm/cn_025.mp3",
+        "use": "作战中1",
+        "source_sha256": "7f6bbf73afd70cb68fdbe4c0a9c76b661c39d82809caedc3c2cec547b10d1108",
+        "import_sha256": "9e9eea8d313b554b110521b75841fc8551b50ecd1b5d34ba63ce6bc2fb479fb7",
+        "distribution": "private_test_only"
+      },
+      "command": {
+        "file": "platinum_command_10.ogg",
+        "original_file": "CN_026.wav",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_204_platnm/cn_026.mp3",
+        "use": "作战中2",
+        "source_sha256": "c6468a12943f959f3db1df95a47597e8f7a3b62559152a2460dd4146f66ce6d0",
+        "import_sha256": "249f25bcdacee06c0480b8733f9641b844681b26fe3a230b5a1c95bc22efbb7b",
+        "distribution": "private_test_only"
+      }
+    }
+  },
+  "wayfarer": {
+    "operator": "旅骨",
+    "operator_id": "char_4232_hbound",
+    "page": "https://prts.wiki/w/%E6%97%85%E9%AA%A8/语音记录",
+    "language": "普通话",
+    "clips": {
+      "select": {
+        "file": "wayfarer_select_10.ogg",
+        "original_file": "CN_021.wav",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4232_hbound/cn_021.mp3",
+        "use": "选中干员1",
+        "source_sha256": "cb7bcce5928926ce6488a4313e04fb54783048ddea90605e9e71d31758cbcac3",
+        "import_sha256": "b24da35e7af435ec672605fea75f8d34fac586afa4a1a72a981880b7c27413af",
+        "distribution": "private_test_only"
+      },
+      "deploy": {
+        "file": "wayfarer_deploy_10.ogg",
+        "original_file": "CN_023.wav",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4232_hbound/cn_023.mp3",
+        "use": "部署1",
+        "source_sha256": "100c3b3c1da304bdcdf726743bd762c93ea961a5cfad309f7efd7e4ebc43345b",
+        "import_sha256": "56a29631a9fe5be1ceb7bc3ea112f307975a83a83a6f55790447a04b2f122f71",
+        "distribution": "private_test_only"
+      },
+      "attack": {
+        "file": "wayfarer_attack_10.ogg",
+        "original_file": "CN_025.wav",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4232_hbound/cn_025.mp3",
+        "use": "作战中1",
+        "source_sha256": "7e260f5827490e842b62d8e0f2639608e0f3313c4cf46e323bc1596bb2f698e0",
+        "import_sha256": "3b8f8dcbc061729e2ad68c6aa816eea9173612ce1b85ea62c6ac5a2795d13f36",
+        "distribution": "private_test_only"
+      },
+      "tactic": {
+        "file": "wayfarer_tactic_10.ogg",
+        "original_file": "CN_026.wav",
+        "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4232_hbound/cn_026.mp3",
+        "use": "作战中2",
+        "source_sha256": "8d1d0b4e06626c8ab2e10e33753fa71c16222c4d6fa831a9af4081ece5436da1",
+        "import_sha256": "bc4123515f8db06d030855fa4de1b44b1aaeeddb529bb32671bdbea054fbbb82",
+        "distribution": "private_test_only"
+      }
+    }
+  }
+}

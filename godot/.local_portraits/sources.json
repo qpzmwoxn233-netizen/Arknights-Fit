@@ -1,0 +1,622 @@
+{
+  "melan": {
+    "unit": "玫兰莎",
+    "kind": "default_operator_illustration",
+    "file": "melan.png",
+    "original_file": "立绘_玫兰莎_1.png",
+    "page": "https://prts.wiki/w/%E7%8E%AB%E5%85%B0%E8%8E%8E",
+    "url": "https://media.prts.wiki/0/09/%E7%AB%8B%E7%BB%98_%E7%8E%AB%E5%85%B0%E8%8E%8E_1.png",
+    "sha256": "8ca4e62663df41e355ff74964123dd27c858790e6cf4dc790deb1d069f5198e4",
+    "size": [
+      1024,
+      1024
+    ],
+    "distribution": "local_preview_only",
+    "artist": "一立里子",
+    "s_activation": {
+      "file": "s_melan.png",
+      "original_file": "立绘_玫兰莎_skin1.png",
+      "stage": "时装·威塞克斯的信件",
+      "page": "https://prts.wiki/w/%E7%8E%AB%E5%85%B0%E8%8E%8E",
+      "url": "https://media.prts.wiki/f/f9/%E7%AB%8B%E7%BB%98_%E7%8E%AB%E5%85%B0%E8%8E%8E_skin1.png",
+      "artist": "一立里子",
+      "sha256": "3903323c42e2c2e0fef87c346f7599ea5bd1b3110fe031673630b115f5a5de14",
+      "size": [
+        2048,
+        2048
+      ],
+      "distribution": "local_preview_only"
+    }
+  },
+  "kroos": {
+    "unit": "克洛丝",
+    "kind": "default_operator_illustration",
+    "file": "kroos.png",
+    "original_file": "立绘_克洛丝_1.png",
+    "page": "https://prts.wiki/w/%E5%85%8B%E6%B4%9B%E4%B8%9D",
+    "url": "https://media.prts.wiki/b/ba/%E7%AB%8B%E7%BB%98_%E5%85%8B%E6%B4%9B%E4%B8%9D_1.png",
+    "sha256": "d2fb67442bc197dcee6fec6126e3d9f24d062f55b4990e9847f019649fbbe396",
+    "size": [
+      1024,
+      1024
+    ],
+    "distribution": "local_preview_only",
+    "artist": "下野宏铭",
+    "s_activation": {
+      "file": "s_kroos.png",
+      "original_file": "立绘_克洛丝_skin1.png",
+      "stage": "时装·魔术师",
+      "page": "https://prts.wiki/w/%E5%85%8B%E6%B4%9B%E4%B8%9D",
+      "url": "https://media.prts.wiki/a/ab/%E7%AB%8B%E7%BB%98_%E5%85%8B%E6%B4%9B%E4%B8%9D_skin1.png",
+      "artist": "下野宏铭",
+      "sha256": "229ba30e00cfd07621529d3d76a4002998546c708d8b436013fb1ddc7fe17662",
+      "size": [
+        2048,
+        2048
+      ],
+      "distribution": "local_preview_only"
+    }
+  },
+  "fang": {
+    "unit": "芬",
+    "kind": "default_operator_illustration",
+    "file": "fang.png",
+    "original_file": "立绘_芬_1.png",
+    "page": "https://prts.wiki/w/%E8%8A%AC",
+    "url": "https://media.prts.wiki/a/af/%E7%AB%8B%E7%BB%98_%E8%8A%AC_1.png",
+    "sha256": "0abe1b98508b83b3460490781e20bdcfd83301ecf40df3316538ee29be538a03",
+    "size": [
+      1024,
+      1024
+    ],
+    "distribution": "local_preview_only",
+    "artist": "下野宏铭",
+    "s_activation": {
+      "file": "s_fang.png",
+      "original_file": "立绘_芬_skin1.png",
+      "stage": "时装·十字郡",
+      "page": "https://prts.wiki/w/%E8%8A%AC",
+      "url": "https://media.prts.wiki/d/de/%E7%AB%8B%E7%BB%98_%E8%8A%AC_skin1.png",
+      "artist": "下野宏铭",
+      "sha256": "eea5ae5ddf5a1d841027540a70108de1c84b53d31bfbdca7b7ba3d88839fcd50",
+      "size": [
+        2048,
+        2048
+      ],
+      "distribution": "local_preview_only"
+    }
+  },
+  "hibisc": {
+    "unit": "芙蓉",
+    "kind": "default_operator_illustration",
+    "file": "hibisc.png",
+    "original_file": "立绘_芙蓉_1.png",
+    "page": "https://prts.wiki/w/%E8%8A%99%E8%93%89",
+    "url": "https://media.prts.wiki/b/b9/%E7%AB%8B%E7%BB%98_%E8%8A%99%E8%93%89_1.png",
+    "sha256": "7f922d390e6c480722d5411001be5d9e48645561ddff9c7fbe4d7061c4d8f2d7",
+    "size": [
+      1024,
+      1024
+    ],
+    "distribution": "local_preview_only",
+    "artist": "下野宏铭",
+    "s_activation": {
+      "file": "s_hibisc.png",
+      "original_file": "立绘_芙蓉_skin1.png",
+      "stage": "时装·守岁人",
+      "page": "https://prts.wiki/w/%E8%8A%99%E8%93%89",
+      "url": "https://media.prts.wiki/9/9f/%E7%AB%8B%E7%BB%98_%E8%8A%99%E8%93%89_skin1.png",
+      "artist": "下野宏铭",
+      "sha256": "8dc4b5a2e32789053548fce9dd3fd6d27b15bdbbeaeba6c28569deb557f44ae8",
+      "size": [
+        2048,
+        2048
+      ],
+      "distribution": "local_preview_only"
+    }
+  },
+  "rope": {
+    "unit": "暗索",
+    "kind": "default_operator_illustration",
+    "file": "rope.png",
+    "original_file": "立绘_暗索_1.png",
+    "page": "https://prts.wiki/w/%E6%9A%97%E7%B4%A2",
+    "url": "https://media.prts.wiki/0/00/%E7%AB%8B%E7%BB%98_%E6%9A%97%E7%B4%A2_1.png",
+    "sha256": "6bb709d71cf6a2a8c591b287bf679201acc98d91b67b39a951ffe011db5f8b46",
+    "size": [
+      1024,
+      1024
+    ],
+    "distribution": "local_preview_only",
+    "artist": "m9nokuro",
+    "s_activation": {
+      "file": "s_rope.png",
+      "original_file": "立绘_暗索_2.png",
+      "stage": "精英二",
+      "page": "https://prts.wiki/w/%E6%9A%97%E7%B4%A2",
+      "url": "https://media.prts.wiki/5/57/%E7%AB%8B%E7%BB%98_%E6%9A%97%E7%B4%A2_2.png",
+      "artist": "m9nokuro",
+      "sha256": "0a58c49cf34da97c28fc7a72acdc43fbf633e671a13a4e416cfaeef2ccb32370",
+      "size": [
+        1380,
+        1380
+      ],
+      "distribution": "local_preview_only"
+    }
+  },
+  "glaze": {
+    "unit": "安比尔",
+    "kind": "default_operator_illustration",
+    "file": "glaze.png",
+    "original_file": "立绘_安比尔_1.png",
+    "page": "https://prts.wiki/w/%E5%AE%89%E6%AF%94%E5%B0%94",
+    "url": "https://media.prts.wiki/3/3e/%E7%AB%8B%E7%BB%98_%E5%AE%89%E6%AF%94%E5%B0%94_1.png",
+    "sha256": "ffa994e38b4ee769b6b1c85d82fa40b2b9cb68e28ab2f5dd274bddf010ba83ee",
+    "size": [
+      1024,
+      1024
+    ],
+    "distribution": "local_preview_only",
+    "artist": "m9nokuro",
+    "s_activation": {
+      "file": "s_glaze.png",
+      "original_file": "立绘_安比尔_2.png",
+      "stage": "精英二",
+      "page": "https://prts.wiki/w/%E5%AE%89%E6%AF%94%E5%B0%94",
+      "url": "https://media.prts.wiki/4/4e/%E7%AB%8B%E7%BB%98_%E5%AE%89%E6%AF%94%E5%B0%94_2.png",
+      "artist": "m9nokuro",
+      "sha256": "5a3b92841ac1cc43caefed95fba1e38bc3a8c68bf2e2bc2d85c340e2bfef6057",
+      "size": [
+        1024,
+        1024
+      ],
+      "distribution": "local_preview_only"
+    }
+  },
+  "greyy": {
+    "unit": "格雷伊",
+    "kind": "default_operator_illustration",
+    "file": "greyy.png",
+    "original_file": "立绘_格雷伊_1.png",
+    "page": "https://prts.wiki/w/%E6%A0%BC%E9%9B%B7%E4%BC%8A",
+    "url": "https://media.prts.wiki/9/93/%E7%AB%8B%E7%BB%98_%E6%A0%BC%E9%9B%B7%E4%BC%8A_1.png",
+    "sha256": "ea317283cb919c40af5093fdf423102bbaedabef564a559a992ebfaa58324a40",
+    "size": [
+      1024,
+      1024
+    ],
+    "distribution": "local_preview_only",
+    "artist": "我妻洛酱",
+    "s_activation": {
+      "file": "s_greyy.png",
+      "original_file": "立绘_格雷伊_2.png",
+      "stage": "精英二",
+      "page": "https://prts.wiki/w/%E6%A0%BC%E9%9B%B7%E4%BC%8A",
+      "url": "https://media.prts.wiki/5/56/%E7%AB%8B%E7%BB%98_%E6%A0%BC%E9%9B%B7%E4%BC%8A_2.png",
+      "artist": "我妻洛酱",
+      "sha256": "61ea4cfc07f82547fc9564328087bee5375435c5f4e970c79cc29736f2726840",
+      "size": [
+        1024,
+        1024
+      ],
+      "distribution": "local_preview_only"
+    }
+  },
+  "snakek": {
+    "unit": "蛇屠箱",
+    "kind": "default_operator_illustration",
+    "file": "snakek.png",
+    "original_file": "立绘_蛇屠箱_1.png",
+    "page": "https://prts.wiki/w/%E8%9B%87%E5%B1%A0%E7%AE%B1",
+    "url": "https://media.prts.wiki/c/c7/%E7%AB%8B%E7%BB%98_%E8%9B%87%E5%B1%A0%E7%AE%B1_1.png",
+    "sha256": "fd4ed031e07e684c5c79d47a20f37c01b8007f47fde70c2abe4688776d1dad60",
+    "size": [
+      1024,
+      1024
+    ],
+    "distribution": "local_preview_only",
+    "artist": "Skade",
+    "s_activation": {
+      "file": "s_snakek.png",
+      "original_file": "立绘_蛇屠箱_2.png",
+      "stage": "精英二",
+      "page": "https://prts.wiki/w/%E8%9B%87%E5%B1%A0%E7%AE%B1",
+      "url": "https://media.prts.wiki/e/eb/%E7%AB%8B%E7%BB%98_%E8%9B%87%E5%B1%A0%E7%AE%B1_2.png",
+      "artist": "Skade",
+      "sha256": "710788e72b44218f5399be9ee28f6e94d05697d33f362e6cde352fd2fe27552f",
+      "size": [
+        1024,
+        1024
+      ],
+      "distribution": "local_preview_only"
+    }
+  },
+  "chen": {
+    "unit": "陈",
+    "kind": "default_operator_illustration",
+    "file": "chen.png",
+    "original_file": "立绘_陈_1.png",
+    "page": "https://prts.wiki/w/%E9%99%88",
+    "url": "https://media.prts.wiki/b/bc/%E7%AB%8B%E7%BB%98_%E9%99%88_1.png",
+    "sha256": "37a5d9fab437c72f2d11164ae68b3e6637f25d5187e6c841e976663eb9a3bda8",
+    "size": [
+      1024,
+      1024
+    ],
+    "distribution": "local_preview_only",
+    "artist": "唯@W",
+    "s_activation": {
+      "file": "s_chen.png",
+      "original_file": "立绘_陈_2.png",
+      "stage": "精英二",
+      "page": "https://prts.wiki/w/%E9%99%88",
+      "url": "https://media.prts.wiki/d/d0/%E7%AB%8B%E7%BB%98_%E9%99%88_2.png",
+      "artist": "唯@W",
+      "sha256": "cd871c6412a599e8637c074c39435e045d8d6c31830b82824ca7e49c191f49d1",
+      "size": [
+        2048,
+        2048
+      ],
+      "distribution": "local_preview_only"
+    }
+  },
+  "kaleido": {
+    "unit": "镜匠",
+    "kind": "default_operator_illustration",
+    "file": "kaleido.png",
+    "original_file": "立绘_镜匠_1.png",
+    "page": "https://prts.wiki/w/%E9%95%9C%E5%8C%A0",
+    "url": "https://media.prts.wiki/3/3f/%E7%AB%8B%E7%BB%98_%E9%95%9C%E5%8C%A0_1.png",
+    "sha256": "624aee872f7469f554a2a0017305385b9064428adacc9f8e1367d1004ee95076",
+    "size": [
+      1380,
+      1380
+    ],
+    "distribution": "local_preview_only",
+    "artist": "Yukuso",
+    "s_activation": {
+      "file": "s_kaleido.png",
+      "original_file": "立绘_镜匠_2.png",
+      "stage": "精英二",
+      "page": "https://prts.wiki/w/%E9%95%9C%E5%8C%A0",
+      "url": "https://media.prts.wiki/4/48/%E7%AB%8B%E7%BB%98_%E9%95%9C%E5%8C%A0_2.png",
+      "artist": "Yukuso",
+      "sha256": "ddbccd7dc77e27bc57929b55b36168910708f8c90cb2a3637f3ea21ff9f25a59",
+      "size": [
+        2560,
+        2560
+      ],
+      "distribution": "local_preview_only"
+    }
+  },
+  "folivo": {
+    "unit": "稀音",
+    "kind": "default_operator_illustration",
+    "file": "folivo.png",
+    "original_file": "立绘_稀音_1.png",
+    "page": "https://prts.wiki/w/%E7%A8%80%E9%9F%B3",
+    "url": "https://media.prts.wiki/d/dd/%E7%AB%8B%E7%BB%98_%E7%A8%80%E9%9F%B3_1.png",
+    "sha256": "27f2e05438945ddbf794cc4658574db8de08ec78b49fab0a103fd26e742b7f62",
+    "size": [
+      1024,
+      1024
+    ],
+    "distribution": "local_preview_only",
+    "artist": "アシマ",
+    "s_activation": {
+      "file": "s_folivo.png",
+      "original_file": "立绘_稀音_2.png",
+      "stage": "精英二",
+      "page": "https://prts.wiki/w/%E7%A8%80%E9%9F%B3",
+      "url": "https://media.prts.wiki/f/f5/%E7%AB%8B%E7%BB%98_%E7%A8%80%E9%9F%B3_2.png",
+      "artist": "アシマ",
+      "sha256": "bcd05134ea6f8c50ba4e1a5287b98bf5a7f338df7d2bc9d55e45d8847d55cf24",
+      "size": [
+        2048,
+        2048
+      ],
+      "distribution": "local_preview_only"
+    }
+  },
+  "makiri": {
+    "unit": "松桐",
+    "kind": "default_operator_illustration",
+    "file": "makiri.png",
+    "original_file": "立绘_松桐_1.png",
+    "page": "https://prts.wiki/w/%E6%9D%BE%E6%A1%90",
+    "url": "https://media.prts.wiki/8/87/%E7%AB%8B%E7%BB%98_%E6%9D%BE%E6%A1%90_1.png",
+    "sha256": "4cff7a877d4cf1ff4b380e32598ae79e3ac382923af630c4801ca01f53069a5a",
+    "size": [
+      1600,
+      1600
+    ],
+    "distribution": "local_preview_only",
+    "artist": "AerialB",
+    "s_activation": {
+      "file": "s_makiri.png",
+      "original_file": "立绘_松桐_2.png",
+      "stage": "精英二",
+      "page": "https://prts.wiki/w/%E6%9D%BE%E6%A1%90",
+      "url": "https://media.prts.wiki/e/ec/%E7%AB%8B%E7%BB%98_%E6%9D%BE%E6%A1%90_2.png",
+      "artist": "AerialB",
+      "sha256": "a7cd47792533b12c268697f7604e4ed941f58336b7ec1fa18a81accbd8e8e489",
+      "size": [
+        2560,
+        2560
+      ],
+      "distribution": "local_preview_only"
+    }
+  },
+  "camera": {
+    "unit": "移动摄影器",
+    "kind": "game_icon",
+    "file": "camera.png",
+    "original_file": "头像_召唤物_移动摄影器.png",
+    "page": "https://prts.wiki/w/%E7%A7%BB%E5%8A%A8%E6%91%84%E5%BD%B1%E5%99%A8",
+    "url": "https://media.prts.wiki/d/d5/%E5%A4%B4%E5%83%8F_%E5%8F%AC%E5%94%A4%E7%89%A9_%E7%A7%BB%E5%8A%A8%E6%91%84%E5%BD%B1%E5%99%A8.png",
+    "sha256": "295b6d0800c69b7184ac406ce03750feffe5cfdea5062bf947b3ee3a4855a6b1",
+    "size": [
+      180,
+      180
+    ],
+    "distribution": "local_preview_only"
+  },
+  "yanyou": {
+    "unit": "炎佑",
+    "kind": "game_icon",
+    "file": "yanyou.png",
+    "original_file": "头像_敌人_“炎佑”.png",
+    "page": "https://prts.wiki/w/%E7%82%8E%E4%BD%91",
+    "url": "https://media.prts.wiki/4/40/%E5%A4%B4%E5%83%8F_%E6%95%8C%E4%BA%BA_%E2%80%9C%E7%82%8E%E4%BD%91%E2%80%9D.png",
+    "sha256": "a02d0e611328157a2d94eace808bf7e57c7d16b5a293cc2690db7c9b90353126",
+    "size": [
+      158,
+      158
+    ],
+    "distribution": "local_preview_only"
+  },
+  "platinum": {
+    "unit": "白金",
+    "s_activation": {
+      "file": "s_platinum.png",
+      "original_file": "立绘_白金_2.png",
+      "page": "https://prts.wiki/w/%E7%99%BD%E9%87%91",
+      "url": "https://media.prts.wiki/7/77/%E7%AB%8B%E7%BB%98_%E7%99%BD%E9%87%91_2.png",
+      "sha256": "e2f3e03ff06bcb5ad19646babe2002d0af6721da73224734caba5cf64c009693",
+      "size": [
+        2048,
+        2048
+      ],
+      "distribution": "local_preview_only",
+      "stage": "精英二",
+      "use": "S 级进入演出"
+    },
+    "avatar": {
+      "file": "avatar_platinum.png",
+      "original_file": "立绘_白金_1.png",
+      "stage": "精英零",
+      "page": "https://prts.wiki/w/%E7%99%BD%E9%87%91",
+      "url": "https://media.prts.wiki/5/56/%E7%AB%8B%E7%BB%98_%E7%99%BD%E9%87%91_1.png",
+      "sha256": "fc81cb1b8fc6d31971b89305925b120165b3966f6e7e900d946da64eddaaf5ae",
+      "size": [
+        1024,
+        1024
+      ],
+      "distribution": "local_preview_only",
+      "project_path": "Assets/Presentation/SAbilityTest/avatar_platinum.png",
+      "texture": "Assets/Presentation/SAbilityTest/avatar_platinum.tres",
+      "crop_px": [
+        463,
+        54,
+        148,
+        148
+      ],
+      "use": "地图、编队、招募、单位详情与图鉴头像"
+    }
+  },
+  "wayfarer": {
+    "unit": "旅骨",
+    "s_activation": {
+      "file": "s_wayfarer.png",
+      "original_file": "立绘_旅骨_2.png",
+      "page": "https://prts.wiki/w/%E6%97%85%E9%AA%A8",
+      "url": "https://media.prts.wiki/d/d8/%E7%AB%8B%E7%BB%98_%E6%97%85%E9%AA%A8_2.png",
+      "sha256": "00edbf851e5d00f2e55d71c5588fd9bd1bbd8276a4e824fe2d681fc739721cad",
+      "size": [
+        2428,
+        2428
+      ],
+      "distribution": "local_preview_only",
+      "stage": "精英二",
+      "use": "S 级进入演出"
+    },
+    "avatar": {
+      "file": "avatar_wayfarer.png",
+      "original_file": "立绘_旅骨_1.png",
+      "stage": "精英零",
+      "page": "https://prts.wiki/w/%E6%97%85%E9%AA%A8",
+      "url": "https://media.prts.wiki/4/45/%E7%AB%8B%E7%BB%98_%E6%97%85%E9%AA%A8_1.png",
+      "sha256": "634f2fa25cd3af766b536a2701ccb691a7b68bd7b9760b9bb6fefb266d1fd613",
+      "size": [
+        1716,
+        1716
+      ],
+      "distribution": "local_preview_only",
+      "project_path": "Assets/Presentation/SAbilityTest/avatar_wayfarer.png",
+      "texture": "Assets/Presentation/SAbilityTest/avatar_wayfarer.tres",
+      "crop_px": [
+        864,
+        204,
+        190,
+        190
+      ],
+      "use": "地图、编队、招募、单位详情与图鉴头像"
+    }
+  },
+  "floating_engine": {
+    "unit": "浮游引擎",
+    "kind": "skill_icon",
+    "file": "floating_engine.png",
+    "original_file": "技能_座浅.png",
+    "page": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E6%8A%80%E8%83%BD_%E5%BA%A7%E6%B5%85.png",
+    "url": "https://media.prts.wiki/0/0e/%E6%8A%80%E8%83%BD_%E5%BA%A7%E6%B5%85.png",
+    "sha256": "cb0dcc79cc8c6faeb71522b71be447e718da2f6a52a4477614c44338d3b91895",
+    "size": [
+      128,
+      128
+    ],
+    "distribution": "local_preview_only",
+    "project_path": "Assets/Presentation/SAbilityTest/floating_engine.png",
+    "use": "浮游引擎：地图、单位详情及图鉴"
+  },
+  "istina": {
+    "unit": "真理",
+    "kind": "default_operator_illustration",
+    "file": "istina.png",
+    "original_file": "立绘_真理_1.png",
+    "page": "https://prts.wiki/w/%E7%9C%9F%E7%90%86",
+    "file_page": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E7%9C%9F%E7%90%86_1.png",
+    "url": "https://media.prts.wiki/1/19/%E7%AB%8B%E7%BB%98_%E7%9C%9F%E7%90%86_1.png",
+    "sha256": "9df7e82d729abd04f2c7146aff9095a637e0dd2481fbe153185e3be39347bcd1",
+    "prts_sha1": "700cf59e780a82998729d1142d3e4aa8986a21ff",
+    "size": [
+      1024,
+      1024
+    ],
+    "distribution": "local_preview_only",
+    "s_activation": {
+      "stage": "精英二",
+      "file": "s_istina.png",
+      "original_file": "立绘_真理_2.png",
+      "page": "https://prts.wiki/w/%E7%9C%9F%E7%90%86",
+      "file_page": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E7%9C%9F%E7%90%86_2.png",
+      "url": "https://media.prts.wiki/3/30/%E7%AB%8B%E7%BB%98_%E7%9C%9F%E7%90%86_2.png",
+      "sha256": "ababe26da7e3232702407b953b3457ca596ea707c1b2773e840e8752faaa4ade",
+      "prts_sha1": "1d88509eae236b1bd919367064d84a9feaa66514",
+      "size": [
+        2048,
+        2048
+      ],
+      "distribution": "local_preview_only",
+      "artist": "Skade"
+    },
+    "avatar": {
+      "file": "avatar_istina.png",
+      "original_file": "立绘_真理_1.png",
+      "source": "istina.png",
+      "crop_ltrb": [
+        378,
+        6,
+        634,
+        262
+      ],
+      "sha256": "1e8ebb6b7c7ee5778fd301af40a6eed8d45e35d9b857598317bff225d6a67728",
+      "size": [
+        240,
+        240
+      ],
+      "distribution": "local_preview_only"
+    },
+    "artist": "Skade"
+  },
+  "fengxu": {
+    "unit": "风絮",
+    "kind": "default_operator_illustration",
+    "file": "fengxu.png",
+    "original_file": "立绘_风絮_1.png",
+    "page": "https://prts.wiki/w/%E9%A3%8E%E7%B5%AE",
+    "file_page": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E9%A3%8E%E7%B5%AE_1.png",
+    "url": "https://media.prts.wiki/d/d4/%E7%AB%8B%E7%BB%98_%E9%A3%8E%E7%B5%AE_1.png",
+    "sha256": "66ff98ed378ade5d18c437c168a7b5762991919d5d6ec0a9012d7d99b019852a",
+    "prts_sha1": "1108186437ece2d6dfa301e08b4b4590bbccce77",
+    "size": [
+      1264,
+      1264
+    ],
+    "distribution": "local_preview_only",
+    "s_activation": {
+      "stage": "精英二",
+      "file": "s_fengxu.png",
+      "original_file": "立绘_风絮_2.png",
+      "page": "https://prts.wiki/w/%E9%A3%8E%E7%B5%AE",
+      "file_page": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E9%A3%8E%E7%B5%AE_2.png",
+      "url": "https://media.prts.wiki/0/0b/%E7%AB%8B%E7%BB%98_%E9%A3%8E%E7%B5%AE_2.png",
+      "sha256": "36533450fe5672702234edf5666d230a9a4186841411256b8c24fe4b5911116b",
+      "prts_sha1": "1a9a7ad406e707df30402711452c253b8b189d08",
+      "size": [
+        2400,
+        2400
+      ],
+      "distribution": "local_preview_only",
+      "artist": "二开"
+    },
+    "avatar": {
+      "file": "avatar_fengxu.png",
+      "original_file": "立绘_风絮_1.png",
+      "source": "fengxu.png",
+      "crop_ltrb": [
+        470,
+        0,
+        750,
+        280
+      ],
+      "sha256": "7e87667fb70d539a5cf18bfa0e0a33dc7f9033bf6c4b8e2a18a512dfa981f8ee",
+      "size": [
+        240,
+        240
+      ],
+      "distribution": "local_preview_only"
+    },
+    "artist": "二开"
+  },
+  "yunji": {
+    "unit": "云迹",
+    "kind": "default_operator_illustration",
+    "file": "yunji.png",
+    "original_file": "立绘_云迹_1.png",
+    "page": "https://prts.wiki/w/%E4%BA%91%E8%BF%B9",
+    "file_page": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E4%BA%91%E8%BF%B9_1.png",
+    "url": "https://media.prts.wiki/c/ca/%E7%AB%8B%E7%BB%98_%E4%BA%91%E8%BF%B9_1.png",
+    "sha256": "a3d368521b957487850279164868b2d10524b5cfc4515f0aae61295e54ff87c0",
+    "prts_sha1": "99fd9279da76772d372e5fd397bb2b7a196724bd",
+    "size": [
+      1212,
+      1212
+    ],
+    "distribution": "local_preview_only",
+    "s_activation": {
+      "stage": "精英二",
+      "file": "s_yunji.png",
+      "original_file": "立绘_云迹_2.png",
+      "page": "https://prts.wiki/w/%E4%BA%91%E8%BF%B9",
+      "file_page": "https://prts.wiki/w/%E6%96%87%E4%BB%B6:%E7%AB%8B%E7%BB%98_%E4%BA%91%E8%BF%B9_2.png",
+      "url": "https://media.prts.wiki/f/fd/%E7%AB%8B%E7%BB%98_%E4%BA%91%E8%BF%B9_2.png",
+      "sha256": "111c6acdc176a685361bfa4b57bf1913300c1181833751a673419153487d3ba7",
+      "prts_sha1": "93cfac7d7f943ceb0fbeb6c241068d99fccfc001",
+      "size": [
+        1920,
+        1920
+      ],
+      "distribution": "local_preview_only",
+      "artist": "虬墨一型"
+    },
+    "avatar": {
+      "file": "avatar_yunji.png",
+      "original_file": "立绘_云迹_1.png",
+      "source": "yunji.png",
+      "crop_ltrb": [
+        428,
+        0,
+        697,
+        269
+      ],
+      "sha256": "7b3fbeb67efbe3361367f39862ff0ae75287cf79b2d1d040ddb98e92501e7daf",
+      "size": [
+        240,
+        240
+      ],
+      "distribution": "local_preview_only"
+    },
+    "artist": "虬墨一型"
+  }
+}

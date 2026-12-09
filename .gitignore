@@ -1,0 +1,19 @@
+# Local import cache and build artifacts.
+/godot/.godot/
+/dist/
+/tools/__pycache__/
+/godot/export_credentials.cfg
+/godot/Assets/Presentation/SAbilityTest/
+
+# 验收证据（构建产物、录音、日志，共约 1.7 GB，含超过 GitHub 100 MB 单文件上限的 exe/apk）
+/godot/docs/evidence/
+
+# Unlicensed original artwork is for local editor preview only.
+/godot/.local_portraits/*
+!/godot/.local_portraits/.gdignore
+!/godot/.local_portraits/sources.json
+
+# Original upgrade audio, for local editor preview only.
+/godot/.local_audio/*
+!/godot/.local_audio/.gdignore
+!/godot/.local_audio/sources.json

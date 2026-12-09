@@ -1,0 +1,59 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="无际纷争·拟合"
+config/version="1.0.4"
+config/description="单人卡牌驱动战棋 · Godot 版"
+run/main_scene="res://Scenes/Main.tscn"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+
+[autoload]
+
+App="*res://Scripts/App.gd"
+Settings="*res://Scripts/GameSettings.gd"
+Sfx="*res://Scripts/Sfx.gd"
+Music="*res://Scripts/Music.gd"
+Profiles="*res://Scripts/Profiles.gd"
+
+[debug]
+
+gdscript/warnings/unused_variable=0
+gdscript/warnings/unused_local_constant=0
+gdscript/warnings/shadowed_variable=0
+gdscript/warnings/standalone_expression=0
+gdscript/warnings/standalone_ternary=0
+gdscript/warnings/integer_division=0
+gdscript/warnings/narrowing_conversion=0
+gdscript/warnings/inference_on_variant=0
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=920
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=0
+
+[input_devices]
+
+pointing/emulate_mouse_from_touch=true
+
+[gui]
+
+theme/custom="res://Assets/Theme.tres"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.043, 0.055, 0.07, 1)

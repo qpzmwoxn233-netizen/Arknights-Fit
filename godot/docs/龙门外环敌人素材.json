@@ -1,0 +1,26 @@
+[
+  {
+    "asset": "res://Assets/Enemies/longmen_patrol.png",
+    "reference_enemy": "空降兵",
+    "page": "https://prts.wiki/w/%E7%A9%BA%E9%99%8D%E5%85%B5",
+    "image": "https://media.prts.wiki/f/f7/%E5%A4%B4%E5%83%8F_%E6%95%8C%E4%BA%BA_%E7%A9%BA%E9%99%8D%E5%85%B5.png"
+  },
+  {
+    "asset": "res://Assets/Enemies/longmen_crossbow.png",
+    "reference_enemy": "弩手",
+    "page": "https://prts.wiki/w/%E5%BC%A9%E6%89%8B",
+    "image": "https://media.prts.wiki/5/55/%E5%A4%B4%E5%83%8F_%E6%95%8C%E4%BA%BA_%E5%BC%A9%E6%89%8B.png"
+  },
+  {
+    "asset": "res://Assets/Enemies/longmen_guard.png",
+    "reference_enemy": "重装防御者",
+    "page": "https://prts.wiki/w/%E9%87%8D%E8%A3%85%E9%98%B2%E5%BE%A1%E8%80%85",
+    "image": "https://media.prts.wiki/f/f0/%E5%A4%B4%E5%83%8F_%E6%95%8C%E4%BA%BA_%E9%87%8D%E8%A3%85%E9%98%B2%E5%BE%A1%E8%80%85.png"
+  },
+  {
+    "asset": "res://Assets/Enemies/longmen_boss.png",
+    "reference_enemy": "萨卡兹百夫长",
+    "page": "https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E7%99%BE%E5%A4%AB%E9%95%BF",
+    "image": "https://media.prts.wiki/5/58/%E5%A4%B4%E5%83%8F_%E6%95%8C%E4%BA%BA_%E8%90%A8%E5%8D%A1%E5%85%B9%E7%99%BE%E5%A4%AB%E9%95%BF.png"
+  }
+]

@@ -1,0 +1,586 @@
+{
+ "◆1【一串钱伥】": {
+  "color": "blue",
+  "count": 1
+ },
+ "装备": {
+  "color": "yellow",
+  "count": 11
+ },
+ "战术：": {
+  "color": "pink",
+  "count": 9
+ },
+ "◆2【天师锦囊】": {
+  "color": "blue",
+  "count": 1
+ },
+ "招募": {
+  "color": "yellow",
+  "count": 4
+ },
+ "◆3【襁褓白泽】": {
+  "color": "blue",
+  "count": 1
+ },
+ "后备角色": {
+  "color": "yellow",
+  "count": 2
+ },
+ "◆4【桂花杯：识梅】": {
+  "color": "blue",
+  "count": 1
+ },
+ "◆5【桂花杯：方窥】": {
+  "color": "blue",
+  "count": 1
+ },
+ "◆6【桂花杯：桃染】": {
+  "color": "blue",
+  "count": 1
+ },
+ "调度": {
+  "color": "yellow",
+  "count": 7
+ },
+ "◆7【桂花杯：墨黑】": {
+  "color": "blue",
+  "count": 1
+ },
+ "◆8【封神榜】": {
+  "color": "blue",
+  "count": 1
+ },
+ "【招募位域】": {
+  "color": "purple",
+  "count": 2
+ },
+ "造成": {
+  "color": "red",
+  "count": 8
+ },
+ "伤害": {
+  "color": "red",
+  "count": 12
+ },
+ "◆9【长明灯引】": {
+  "color": "blue",
+  "count": 1
+ },
+ "攻击力+100%": {
+  "color": "red",
+  "count": 3
+ },
+ "10◆【留春】": {
+  "color": "blue",
+  "count": 1
+ },
+ "限定战术：": {
+  "color": "pink",
+  "count": 3
+ },
+ "◆12【果腹】": {
+  "color": "blue",
+  "count": 1
+ },
+ "移行": {
+  "color": "blue",
+  "count": 4
+ },
+ "◆13【复得之轮】": {
+  "color": "blue",
+  "count": 1
+ },
+ "◆14【悲伤的红】": {
+  "color": "blue",
+  "count": 1
+ },
+ "力量": {
+  "color": "pink",
+  "count": 6
+ },
+ "◆15【薄行囊】": {
+  "color": "blue",
+  "count": 1
+ },
+ "前线上限+1": {
+  "color": "yellow",
+  "count": 1
+ },
+ "◆16【药枚】": {
+  "color": "blue",
+  "count": 1
+ },
+ "缓冲": {
+  "color": "pink",
+  "count": 1
+ },
+ "◆17【剑锤】": {
+  "color": "blue",
+  "count": 1
+ },
+ "获得": {
+  "color": "teal",
+  "count": 5
+ },
+ "防护层数+100%": {
+  "color": "teal",
+  "count": 1
+ },
+ "◆18【古堡的子嗣】": {
+  "color": "blue",
+  "count": 1
+ },
+ "攻击距离": {
+  "color": "red",
+  "count": 2
+ },
+ "以外": {
+  "color": "blue",
+  "count": 1
+ },
+ "◆19【厄运火杆】": {
+  "color": "blue",
+  "count": 1
+ },
+ "攻击距离+2": {
+  "color": "red",
+  "count": 3
+ },
+ "击败": {
+  "color": "red",
+  "count": 1
+ },
+ "◆20【璀璨悲泣】": {
+  "color": "blue",
+  "count": 1
+ },
+ "无限升级": {
+  "color": "yellow",
+  "count": 3
+ },
+ "伤害+100%": {
+  "color": "red",
+  "count": 1
+ },
+ "1-1【石棺】": {
+  "color": "blue",
+  "count": 1
+ },
+ "【无限任务：唤醒】": {
+  "color": "yellow",
+  "count": 1
+ },
+ "需求：": {
+  "color": "yellow",
+  "count": 4
+ },
+ "奖励：": {
+  "color": "yellow",
+  "count": 4
+ },
+ "1-2【尘烟小径】": {
+  "color": "blue",
+  "count": 1
+ },
+ "【任务：救助伤员】": {
+  "color": "yellow",
+  "count": 1
+ },
+ "1-3【废墟街道】": {
+  "color": "blue",
+  "count": 1
+ },
+ "击败：": {
+  "color": "red",
+  "count": 2
+ },
+ "解锁1-4": {
+  "color": "blue",
+  "count": 1
+ },
+ "1-5【落红之树】": {
+  "color": "blue",
+  "count": 1
+ },
+ "【任务：摘取果实】": {
+  "color": "yellow",
+  "count": 1
+ },
+ "①【制式拔刀剑】": {
+  "color": "blue",
+  "count": 1
+ },
+ "核心能力": {
+  "color": "yellow",
+  "count": 9
+ },
+ "攻击力+1": {
+  "color": "red",
+  "count": 3
+ },
+ "②【刻苦训练】": {
+  "color": "blue",
+  "count": 1
+ },
+ "③【前突斩】": {
+  "color": "blue",
+  "count": 1
+ },
+ "移动1~2格": {
+  "color": "blue",
+  "count": 1
+ },
+ "攻击力": {
+  "color": "red",
+  "count": 3
+ },
+ "④【拔刀斩】": {
+  "color": "blue",
+  "count": 1
+ },
+ "⑤-S【跃步连环斩】": {
+  "color": "purple",
+  "count": 1
+ },
+ "高能战术：": {
+  "color": "pink",
+  "count": 1
+ },
+ "攻击": {
+  "color": "red",
+  "count": 22
+ },
+ "①【轻型弩箭】": {
+  "color": "blue",
+  "count": 1
+ },
+ "攻击距离+1": {
+  "color": "red",
+  "count": 4
+ },
+ "②【战术翻滚】": {
+  "color": "blue",
+  "count": 1
+ },
+ "统领：": {
+  "color": "yellow",
+  "count": 3
+ },
+ "③【矫捷身手】": {
+  "color": "blue",
+  "count": 1
+ },
+ "移动": {
+  "color": "blue",
+  "count": 1
+ },
+ "④【二连发】": {
+  "color": "blue",
+  "count": 1
+ },
+ "⑤-S【三连发】": {
+  "color": "purple",
+  "count": 1
+ },
+ "前置能力：④": {
+  "color": "orange",
+  "count": 1
+ },
+ "①【前进者长枪】": {
+  "color": "blue",
+  "count": 1
+ },
+ "②【支援号令】": {
+  "color": "blue",
+  "count": 1
+ },
+ "③【指挥统领】": {
+  "color": "blue",
+  "count": 1
+ },
+ "占领": {
+  "color": "yellow",
+  "count": 5
+ },
+ "④【轻量化行军】": {
+  "color": "blue",
+  "count": 1
+ },
+ "X": {
+  "color": "blue",
+  "count": 6
+ },
+ "①【医用源石器械】": {
+  "color": "blue",
+  "count": 1
+ },
+ "恢复": {
+  "color": "teal",
+  "count": 3
+ },
+ "HP": {
+  "color": "teal",
+  "count": 3
+ },
+ "②【治疗力提升】": {
+  "color": "blue",
+  "count": 1
+ },
+ "能力①": {
+  "color": "orange",
+  "count": 3
+ },
+ "③【盈满活力】": {
+  "color": "blue",
+  "count": 1
+ },
+ "④【芙蓉营养餐】": {
+  "color": "blue",
+  "count": 1
+ },
+ "恢复HP": {
+  "color": "teal",
+  "count": 1
+ },
+ "恢复值": {
+  "color": "teal",
+  "count": 1
+ },
+ "力量层数": {
+  "color": "pink",
+  "count": 1
+ },
+ "①【抛线钩爪】": {
+  "color": "blue",
+  "count": 1
+ },
+ "距离≥2": {
+  "color": "blue",
+  "count": 2
+ },
+ "伤害+1": {
+  "color": "red",
+  "count": 1
+ },
+ "②【链式抓取】": {
+  "color": "blue",
+  "count": 1
+ },
+ "跳跃": {
+  "color": "blue",
+  "count": 1
+ },
+ "③【动能加速】": {
+  "color": "blue",
+  "count": 1
+ },
+ "位置": {
+  "color": "blue",
+  "count": 1
+ },
+ "④【饭卡保管】": {
+  "color": "blue",
+  "count": 1
+ },
+ "造成伤害": {
+  "color": "red",
+  "count": 3
+ },
+ "任务": {
+  "color": "yellow",
+  "count": 2
+ },
+ "攻击力+5": {
+  "color": "red",
+  "count": 1
+ },
+ "②【高操控式短铳管】": {
+  "color": "blue",
+  "count": 1
+ },
+ "攻击距离-1": {
+  "color": "red",
+  "count": 1
+ },
+ "③【高速尖头源石弹】": {
+  "color": "blue",
+  "count": 1
+ },
+ "攻击力+4": {
+  "color": "red",
+  "count": 2
+ },
+ "防护": {
+  "color": "teal",
+  "count": 7
+ },
+ "①【电流源石权杖】": {
+  "color": "blue",
+  "count": 1
+ },
+ "距离3": {
+  "color": "blue",
+  "count": 1
+ },
+ "造成等量伤害": {
+  "color": "red",
+  "count": 1
+ },
+ "②【电解性触碰】": {
+  "color": "blue",
+  "count": 1
+ },
+ "③【电流互感】": {
+  "color": "blue",
+  "count": 1
+ },
+ "距离1": {
+  "color": "blue",
+  "count": 1
+ },
+ "④【静电场】": {
+  "color": "blue",
+  "count": 1
+ },
+ "【弧光单元】": {
+  "color": "orange",
+  "count": 5
+ },
+ "受到": {
+  "color": "red",
+  "count": 2
+ },
+ "转移": {
+  "color": "blue",
+  "count": 1
+ },
+ "①【棒球接力】": {
+  "color": "blue",
+  "count": 1
+ },
+ "②【合金升级】": {
+  "color": "blue",
+  "count": 1
+ },
+ "攻击力+2": {
+  "color": "red",
+  "count": 1
+ },
+ "不造成伤害": {
+  "color": "red",
+  "count": 1
+ },
+ "伤害值": {
+  "color": "red",
+  "count": 1
+ },
+ "③【壳状防御】": {
+  "color": "blue",
+  "count": 1
+ },
+ "④【全垒打】": {
+  "color": "blue",
+  "count": 1
+ },
+ "获得防护": {
+  "color": "teal",
+  "count": 1
+ },
+ "①【炎息】": {
+  "color": "blue",
+  "count": 1
+ },
+ "前线上限": {
+  "color": "yellow",
+  "count": 1
+ },
+ "点燃": {
+  "color": "purple",
+  "count": 1
+ },
+ "②【照烛】": {
+  "color": "blue",
+  "count": 1
+ },
+ "T10【险路恶敌】": {
+  "color": "pink",
+  "count": 1
+ },
+ "挑战领域1-5": {
+  "color": "pink",
+  "count": 1
+ },
+ "【敌人：士兵】": {
+  "color": "red",
+  "count": 1
+ },
+ "〖生命〗8": {
+  "color": "teal",
+  "count": 1
+ },
+ "〖攻击〗2": {
+  "color": "red",
+  "count": 1
+ },
+ "〖升级〗2": {
+  "color": "yellow",
+  "count": 1
+ },
+ "行动①【撞击】": {
+  "color": "purple",
+  "count": 1
+ },
+ "距离≤1": {
+  "color": "blue",
+  "count": 2
+ },
+ "终止": {
+  "color": "yellow",
+  "count": 1
+ },
+ "行动②【调动】": {
+  "color": "purple",
+  "count": 1
+ },
+ "移动1格": {
+  "color": "blue",
+  "count": 2
+ },
+ "能力①【外壳硬化】": {
+  "color": "blue",
+  "count": 1
+ },
+ "能力②【尖刺升级】": {
+  "color": "blue",
+  "count": 1
+ },
+ "〖生命〗15": {
+  "color": "teal",
+  "count": 1
+ },
+ "〖攻击〗3": {
+  "color": "red",
+  "count": 1
+ },
+ "〖升级〗3": {
+  "color": "yellow",
+  "count": 1
+ },
+ "行动①【突袭斩】": {
+  "color": "purple",
+  "count": 1
+ },
+ "能力①【刀刃磨砺】": {
+  "color": "blue",
+  "count": 1
+ },
+ "攻击力+3": {
+  "color": "red",
+  "count": 1
+ },
+ "能力②【连环斩】": {
+  "color": "blue",
+  "count": 1
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "s_activation": {
+    "original_name": "g_ui_charupgrade",
+    "file": "g_ui_charupgrade.mp3",
+    "source": "https://github.com/ThiagoVsky/arknights-sound/blob/main/general/g_ui/g_ui_charupgrade.mp3",
+    "git_blob": "fa6ce263af15e8ed421026c6417166c54d5a404e",
+    "sha256": "320353d4810c2aca4331576c20dae40ecc0e4c48a4ef864dc4c5a97983ae908b",
+    "duration_seconds": 0.792,
+    "use": "原版干员升级 UI 短音，S 级首次可见入场；不跟随实际发动",
+    "distribution": "本地预览／指定私人测试包；未确认公开分发许可",
+    "private_import": "Assets/Presentation/SAbilityTest/g_ui_charupgrade.mp3"
+  }
+}

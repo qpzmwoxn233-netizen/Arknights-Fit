@@ -1,0 +1,1147 @@
+{
+  "melan": {
+    "operator": "玫兰莎",
+    "operator_id": "char_208_melan",
+    "page": "https://prts.wiki/w/%E7%8E%AB%E5%85%B0%E8%8E%8E/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "language": "普通话",
+    "distribution": "private_test_only",
+    "clips": {
+      "select": [
+        {
+          "title": "选中干员1",
+          "text": "请指示……",
+          "original_file": "CN_021.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_208_melan/cn_021.mp3",
+          "file": "Voices/char_208_melan_cn_021.mp3",
+          "sha256": "5e5caa883c3cb1410658c074afa9d343af31aab6da97f9bd8e9d507470ed966b"
+        },
+        {
+          "title": "选中干员2",
+          "text": "命令是……？",
+          "original_file": "CN_022.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_208_melan/cn_022.mp3",
+          "file": "Voices/char_208_melan_cn_022.mp3",
+          "sha256": "0411a8eb5512f78587a7f3ced7c064841a2b8b3312948ed4b1a50d2d6788dbe0"
+        }
+      ],
+      "damage": [
+        {
+          "title": "作战中1",
+          "text": "打倒你……！",
+          "original_file": "CN_025.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_208_melan/cn_025.mp3",
+          "file": "Voices/char_208_melan_cn_025.mp3",
+          "sha256": "7d74fca7097544345c7738ce404a4f673320a65737b1e690c787d690b7f1a5eb"
+        },
+        {
+          "title": "作战中2",
+          "text": "斩。",
+          "original_file": "CN_026.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_208_melan/cn_026.mp3",
+          "file": "Voices/char_208_melan_cn_026.mp3",
+          "sha256": "48c5e2d392f76be623a66e2636504636d79aa15e862820f22c1f1d807ab7207c"
+        }
+      ],
+      "deploy": [
+        {
+          "title": "部署1",
+          "text": "了解了。",
+          "original_file": "CN_023.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_208_melan/cn_023.mp3",
+          "file": "Voices/char_208_melan_cn_023.mp3",
+          "sha256": "01426a0458ba83684f94c8cf445152b9fdac1ca2b6ad68033d51b656e58f5242"
+        }
+      ],
+      "tactic": [
+        {
+          "title": "部署2",
+          "text": "尽我所能。",
+          "original_file": "CN_024.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_208_melan/cn_024.mp3",
+          "file": "Voices/char_208_melan_cn_024.mp3",
+          "sha256": "9ee0ee69b48c2e433a833a69fd1431b28b6f4accc2fe8a6b6fa9bb64d1fd2938"
+        }
+      ]
+    }
+  },
+  "kroos": {
+    "operator": "克洛丝",
+    "operator_id": "char_124_kroos",
+    "page": "https://prts.wiki/w/%E5%85%8B%E6%B4%9B%E4%B8%9D/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "language": "普通话",
+    "distribution": "private_test_only",
+    "clips": {
+      "select": [
+        {
+          "title": "选中干员1",
+          "text": "好~",
+          "original_file": "CN_021.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_124_kroos/cn_021.mp3",
+          "file": "Voices/char_124_kroos_cn_021.mp3",
+          "sha256": "29362a75cfabe38cf5019da0b7c60b26b9e8ce2b9cb67ed3b1d5105faf435f6f"
+        },
+        {
+          "title": "选中干员2",
+          "text": "慢慢来就好哦~",
+          "original_file": "CN_022.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_124_kroos/cn_022.mp3",
+          "file": "Voices/char_124_kroos_cn_022.mp3",
+          "sha256": "ee91834aff9aaf051978b2a7c47e5fae73099f6b916395f3b2511fa5a0a8c23a"
+        }
+      ],
+      "damage": [
+        {
+          "title": "作战中1",
+          "text": "你在这里~",
+          "original_file": "CN_025.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_124_kroos/cn_025.mp3",
+          "file": "Voices/char_124_kroos_cn_025.mp3",
+          "sha256": "bae01b884b1c3f8620fec722cb42723f73dbaab989e3b05532c1a1631291eecc"
+        },
+        {
+          "title": "作战中2",
+          "text": "在~这~里~哦",
+          "original_file": "CN_026.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_124_kroos/cn_026.mp3",
+          "file": "Voices/char_124_kroos_cn_026.mp3",
+          "sha256": "8b31765d39386a176a69f6242ee3da1701c25428b210a3c5eac175beca489fa5"
+        }
+      ],
+      "deploy": [
+        {
+          "title": "部署1",
+          "text": "嗯嗯，听着呢~",
+          "original_file": "CN_023.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_124_kroos/cn_023.mp3",
+          "file": "Voices/char_124_kroos_cn_023.mp3",
+          "sha256": "72e993aea09b795e42b0a7be66a4d0e99ac973abd72c46849cc6d8fd849b04d3"
+        }
+      ],
+      "command": [
+        {
+          "title": "作战中3",
+          "text": "瞄准~！",
+          "original_file": "CN_027.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_124_kroos/cn_027.mp3",
+          "file": "Voices/char_124_kroos_cn_027.mp3",
+          "sha256": "7fb95249cd9d21b3ca2562abca87511f79ad10efb63e24f8731c6c5e1b574632"
+        }
+      ]
+    }
+  },
+  "fang": {
+    "operator": "芬",
+    "operator_id": "char_123_fang",
+    "page": "https://prts.wiki/w/%E8%8A%AC/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "language": "普通话",
+    "distribution": "private_test_only",
+    "clips": {
+      "select": [
+        {
+          "title": "选中干员1",
+          "text": "准备行动。",
+          "original_file": "CN_021.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_123_fang/cn_021.mp3",
+          "file": "Voices/char_123_fang_cn_021.mp3",
+          "sha256": "4bb18e80a59ff5608dee0d2be3bf8c5951a38d7d5828293336948eef77f270a6"
+        },
+        {
+          "title": "选中干员2",
+          "text": "准备万全。",
+          "original_file": "CN_022.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_123_fang/cn_022.mp3",
+          "file": "Voices/char_123_fang_cn_022.mp3",
+          "sha256": "278210a3780cd547ec13944a169b575ad4209a902c9b54be7273b7467fd4fb3a"
+        }
+      ],
+      "damage": [
+        {
+          "title": "作战中1",
+          "text": "刺穿。",
+          "original_file": "CN_025.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_123_fang/cn_025.mp3",
+          "file": "Voices/char_123_fang_cn_025.mp3",
+          "sha256": "495b8729b6f4e433dafe30b866bef2c769ca0d7ea20804fe75ae40a91addca09"
+        },
+        {
+          "title": "部署2",
+          "text": "请交给我们。",
+          "original_file": "CN_024.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_123_fang/cn_024.mp3",
+          "file": "Voices/char_123_fang_cn_024.mp3",
+          "sha256": "40219282403129688df00571ee2652677caafc181b00962e40cac1a9eb540002"
+        }
+      ],
+      "deploy": [
+        {
+          "title": "部署1",
+          "text": "各就各位。",
+          "original_file": "CN_023.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_123_fang/cn_023.mp3",
+          "file": "Voices/char_123_fang_cn_023.mp3",
+          "sha256": "0f781d79a3bf2bad505c9355b7945bcf3da1629395aa2ad5cf59199e83648045"
+        }
+      ],
+      "tactic": [
+        {
+          "title": "部署1",
+          "text": "各就各位。",
+          "original_file": "CN_023.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_123_fang/cn_023.mp3",
+          "file": "Voices/char_123_fang_cn_023.mp3",
+          "sha256": "0f781d79a3bf2bad505c9355b7945bcf3da1629395aa2ad5cf59199e83648045"
+        }
+      ],
+      "command": [
+        {
+          "title": "作战中2",
+          "text": "大家跟着我！",
+          "original_file": "CN_026.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_123_fang/cn_026.mp3",
+          "file": "Voices/char_123_fang_cn_026.mp3",
+          "sha256": "577dd036a7b303ca7241ecb693d267c3ce2ede953b3198a3cb65846fced7c390"
+        }
+      ]
+    }
+  },
+  "hibisc": {
+    "operator": "芙蓉",
+    "operator_id": "char_120_hibisc",
+    "page": "https://prts.wiki/w/%E8%8A%99%E8%93%89/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "language": "普通话",
+    "distribution": "private_test_only",
+    "clips": {
+      "select": [
+        {
+          "title": "选中干员1",
+          "text": "别怕！",
+          "original_file": "CN_021.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_120_hibisc/cn_021.mp3",
+          "file": "Voices/char_120_hibisc_cn_021.mp3",
+          "sha256": "c7487a25b8b0afb1c30a0f8026b9fe65543ad2fc8c593b426543e1cb3dcf7993"
+        },
+        {
+          "title": "选中干员2",
+          "text": "博士？",
+          "original_file": "CN_022.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_120_hibisc/cn_022.mp3",
+          "file": "Voices/char_120_hibisc_cn_022.mp3",
+          "sha256": "08f4845a80e2a64f1b22795625b41fb1e4d55109ac6f62d5a0f9525f4b4a5f3c"
+        }
+      ],
+      "damage": [
+        {
+          "title": "部署1",
+          "text": "嘿咻。",
+          "original_file": "CN_023.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_120_hibisc/cn_023.mp3",
+          "file": "Voices/char_120_hibisc_cn_023.mp3",
+          "sha256": "84ff817dcfc5e520bc79cf743017801515df71c5261fc8560b3861f622814508"
+        },
+        {
+          "title": "作战中1",
+          "text": "请睁开眼睛！",
+          "original_file": "CN_025.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_120_hibisc/cn_025.mp3",
+          "file": "Voices/char_120_hibisc_cn_025.mp3",
+          "sha256": "f4f14d285cf5319b5190d3b9caf9edfa9f7cbd88dc27c215a33418d12517b712"
+        }
+      ],
+      "deploy": [
+        {
+          "title": "部署2",
+          "text": "这里很安全！",
+          "original_file": "CN_024.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_120_hibisc/cn_024.mp3",
+          "file": "Voices/char_120_hibisc_cn_024.mp3",
+          "sha256": "ec78bdcbb2beab73fa8d2e66c96974a7514d595115fa9c63febc4ca39aec81aa"
+        }
+      ],
+      "tactic": [
+        {
+          "title": "作战中2",
+          "text": "我能让你的伤口快速愈合！",
+          "original_file": "CN_026.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_120_hibisc/cn_026.mp3",
+          "file": "Voices/char_120_hibisc_cn_026.mp3",
+          "sha256": "1e053fcdf87a586835c03201ed08a0b394ed8bfb641cc00382af9a2c6c250ac5"
+        }
+      ]
+    }
+  },
+  "rope": {
+    "operator": "暗索",
+    "operator_id": "char_236_rope",
+    "page": "https://prts.wiki/w/%E6%9A%97%E7%B4%A2/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "language": "普通话",
+    "distribution": "private_test_only",
+    "clips": {
+      "select": [
+        {
+          "title": "选中干员1",
+          "text": "正面对决可不适合我啊。",
+          "original_file": "CN_021.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_236_rope/cn_021.mp3",
+          "file": "Voices/char_236_rope_cn_021.mp3",
+          "sha256": "0aa6574db5363052ea0c6577b19b7c21d4ffe2221601ac836e503d2097481d91"
+        },
+        {
+          "title": "选中干员2",
+          "text": "运用好我的长处，拜托了~",
+          "original_file": "CN_022.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_236_rope/cn_022.mp3",
+          "file": "Voices/char_236_rope_cn_022.mp3",
+          "sha256": "af91e542d93f00a54b693f11f9d19d76e01eb2c7c6205403fc90022838914a61"
+        }
+      ],
+      "damage": [
+        {
+          "title": "作战中1",
+          "text": "啊哈！",
+          "original_file": "CN_025.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_236_rope/cn_025.mp3",
+          "file": "Voices/char_236_rope_cn_025.mp3",
+          "sha256": "6e77dbe356fa345dcfe100bbdab88ac74ae935eeb00eb4a0785b2bad9591e323"
+        },
+        {
+          "title": "作战中3",
+          "text": "嘿——！",
+          "original_file": "CN_027.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_236_rope/cn_027.mp3",
+          "file": "Voices/char_236_rope_cn_027.mp3",
+          "sha256": "d141ca562dbdf413dba3642eceb43e25e3cab39758e591bb777a34f09836e08d"
+        }
+      ],
+      "deploy": [
+        {
+          "title": "部署1",
+          "text": "偷偷摸摸~",
+          "original_file": "CN_023.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_236_rope/cn_023.mp3",
+          "file": "Voices/char_236_rope_cn_023.mp3",
+          "sha256": "da1198f6e04920ce179a3e5557a55ad1d1cb0b22683f341c3ec855319c99d257"
+        }
+      ],
+      "command": [
+        {
+          "title": "作战中4",
+          "text": "被这钩子勾中可就跑不了了！",
+          "original_file": "CN_028.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_236_rope/cn_028.mp3",
+          "file": "Voices/char_236_rope_cn_028.mp3",
+          "sha256": "fe0ad9b8453f939a5ebe1ded0c29c1bb6bac7d1c3d3baf8fe315ccd737968e48"
+        }
+      ]
+    }
+  },
+  "glaze": {
+    "operator": "安比尔",
+    "operator_id": "char_302_glaze",
+    "page": "https://prts.wiki/w/%E5%AE%89%E6%AF%94%E5%B0%94/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "language": "普通话",
+    "distribution": "private_test_only",
+    "clips": {
+      "select": [
+        {
+          "title": "选中干员1",
+          "text": "嗯？",
+          "original_file": "CN_021.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_302_glaze/cn_021.mp3",
+          "file": "Voices/char_302_glaze_cn_021.mp3",
+          "sha256": "b861256d28e8d9dfc4b7b54d970ffb990033ac9f5de79a9f433e0dd529f488d6"
+        },
+        {
+          "title": "选中干员2",
+          "text": "等我吃完这根。",
+          "original_file": "CN_022.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_302_glaze/cn_022.mp3",
+          "file": "Voices/char_302_glaze_cn_022.mp3",
+          "sha256": "19c9d42c275350c13c710d2066b631cd74bd2c5625e41662e1dbec3ebdbaa33c"
+        }
+      ],
+      "damage": [
+        {
+          "title": "作战中1",
+          "text": "在这边。",
+          "original_file": "CN_025.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_302_glaze/cn_025.mp3",
+          "file": "Voices/char_302_glaze_cn_025.mp3",
+          "sha256": "0e695979879543eeef289a47b986941ea26e0f5ba71cb2bbdf4c7cfaffcb9b65"
+        },
+        {
+          "title": "作战中2",
+          "text": "你藏得不够隐蔽。",
+          "original_file": "CN_026.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_302_glaze/cn_026.mp3",
+          "file": "Voices/char_302_glaze_cn_026.mp3",
+          "sha256": "1bb65880e1c3e869eef7bdcee2530edd584104c79a4f88c7264e8545041c175f"
+        }
+      ],
+      "deploy": [
+        {
+          "title": "部署1",
+          "text": "射击辅助平台展开。",
+          "original_file": "CN_023.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_302_glaze/cn_023.mp3",
+          "file": "Voices/char_302_glaze_cn_023.mp3",
+          "sha256": "4a7f3e5adafd8dd41f7ea93f9038d7aa4d2d93fd6e1415e30935f13cedf00214"
+        }
+      ]
+    }
+  },
+  "greyy": {
+    "operator": "格雷伊",
+    "operator_id": "char_253_greyy",
+    "page": "https://prts.wiki/w/%E6%A0%BC%E9%9B%B7%E4%BC%8A/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "language": "普通话",
+    "distribution": "private_test_only",
+    "clips": {
+      "select": [
+        {
+          "title": "选中干员1",
+          "text": "我会尽、尽力……",
+          "original_file": "CN_021.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_253_greyy/cn_021.mp3",
+          "file": "Voices/char_253_greyy_cn_021.mp3",
+          "sha256": "cfdc2e556cc44fa16024caf348e3a491bfec819116a8c88de23a2d4f0e1ee027"
+        },
+        {
+          "title": "选中干员2",
+          "text": "我、我应该能行……！",
+          "original_file": "CN_022.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_253_greyy/cn_022.mp3",
+          "file": "Voices/char_253_greyy_cn_022.mp3",
+          "sha256": "bbe83bf0dc17b0dab714023347184b89f4e06536b07427096af5b6f32d9b629e"
+        }
+      ],
+      "damage": [
+        {
+          "title": "作战中1",
+          "text": "别再作恶了！",
+          "original_file": "CN_025.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_253_greyy/cn_025.mp3",
+          "file": "Voices/char_253_greyy_cn_025.mp3",
+          "sha256": "af51f2962db5121b09c77e444ecd4f34e3a09a6dc1078b4e1a6ac752512f4a62"
+        },
+        {
+          "title": "作战中3",
+          "text": "看这、这招！",
+          "original_file": "CN_027.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_253_greyy/cn_027.mp3",
+          "file": "Voices/char_253_greyy_cn_027.mp3",
+          "sha256": "bacbfea6e149fd0fb1cddd999adcfd970b1b874acef0f448d7b9c6091ab63e34"
+        }
+      ],
+      "deploy": [
+        {
+          "title": "部署1",
+          "text": "我得慢慢来……",
+          "original_file": "CN_023.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_253_greyy/cn_023.mp3",
+          "file": "Voices/char_253_greyy_cn_023.mp3",
+          "sha256": "19f6bba942662c8ad827e3edf5ed3dc1522ec42d92b49421b4cbcfaaae580515"
+        }
+      ],
+      "tactic": [
+        {
+          "title": "作战中4",
+          "text": "被电到的话，后果很、很可怕的……！",
+          "original_file": "CN_028.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_253_greyy/cn_028.mp3",
+          "file": "Voices/char_253_greyy_cn_028.mp3",
+          "sha256": "19644ef8e1df079040be02f3f07f06f9b703baef82c5898695859435fd8e0d37"
+        }
+      ]
+    }
+  },
+  "snakek": {
+    "operator": "蛇屠箱",
+    "operator_id": "char_150_snakek",
+    "page": "https://prts.wiki/w/%E8%9B%87%E5%B1%A0%E7%AE%B1/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "language": "普通话",
+    "distribution": "private_test_only",
+    "clips": {
+      "select": [
+        {
+          "title": "选中干员1",
+          "text": "是——",
+          "original_file": "CN_021.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_150_snakek/cn_021.mp3",
+          "file": "Voices/char_150_snakek_cn_021.mp3",
+          "sha256": "6c324688514dc24981028e453c02a07912946f23bda3919dc348eef3cf62c92d"
+        },
+        {
+          "title": "选中干员2",
+          "text": "博士！",
+          "original_file": "CN_022.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_150_snakek/cn_022.mp3",
+          "file": "Voices/char_150_snakek_cn_022.mp3",
+          "sha256": "3cdb251fd205f80c13b54f8da24af3a1a505b37e30d19f04b484bb07b624d567"
+        }
+      ],
+      "damage": [
+        {
+          "title": "作战中1",
+          "text": "没用没用没用！",
+          "original_file": "CN_025.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_150_snakek/cn_025.mp3",
+          "file": "Voices/char_150_snakek_cn_025.mp3",
+          "sha256": "47f3502c0b44ccec8fc9b6cf9a2f70572c52b358ac3e41e161c06ab5c0cea33a"
+        },
+        {
+          "title": "作战中2",
+          "text": "来陪我玩玩吧！",
+          "original_file": "CN_026.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_150_snakek/cn_026.mp3",
+          "file": "Voices/char_150_snakek_cn_026.mp3",
+          "sha256": "7a0da8adffc6430c8ae363e2baede4cb773fc8382593b712ecae229ddc068d9e"
+        }
+      ],
+      "deploy": [
+        {
+          "title": "部署1",
+          "text": "来吧来吧！",
+          "original_file": "CN_023.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_150_snakek/cn_023.mp3",
+          "file": "Voices/char_150_snakek_cn_023.mp3",
+          "sha256": "9bcef7d5c1a974bce2f50c4de106b9742436e51a1f24b1eeb1e1266577a6184e"
+        }
+      ],
+      "tactic": [
+        {
+          "title": "作战中3",
+          "text": "这是我的主场！",
+          "original_file": "CN_027.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_150_snakek/cn_027.mp3",
+          "file": "Voices/char_150_snakek_cn_027.mp3",
+          "sha256": "fb49c3b5d977aff8c9fa7c1520f1d820eb41f8aeb41ef4470571197c5ccc9cb0"
+        }
+      ]
+    }
+  },
+  "chen": {
+    "operator": "陈",
+    "operator_id": "char_010_chen",
+    "page": "https://prts.wiki/w/%E9%99%88/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "language": "普通话",
+    "distribution": "private_test_only",
+    "clips": {
+      "select": [
+        {
+          "title": "选中干员1",
+          "text": "这里是陈。",
+          "original_file": "CN_021.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_010_chen/cn_021.mp3",
+          "file": "Voices/char_010_chen_cn_021.mp3",
+          "sha256": "7a87dfa5f59d27b3b6332cb1dbbde4a8ce89d91e0017c13d4bfb423a815203e8"
+        },
+        {
+          "title": "选中干员2",
+          "text": "我随时可以。",
+          "original_file": "CN_022.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_010_chen/cn_022.mp3",
+          "file": "Voices/char_010_chen_cn_022.mp3",
+          "sha256": "1724f455dd052919d90b136c73220ab3cbdb4f1201594783c6818ca2a4557fce"
+        }
+      ],
+      "damage": [
+        {
+          "title": "作战中1",
+          "text": "斩！",
+          "original_file": "CN_025.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_010_chen/cn_025.mp3",
+          "file": "Voices/char_010_chen_cn_025.mp3",
+          "sha256": "f91729aeb75123d01a9a58da608440ea3aa5551c5a28b95660a6dd1f05244b54"
+        },
+        {
+          "title": "作战中2",
+          "text": "闪！",
+          "original_file": "CN_026.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_010_chen/cn_026.mp3",
+          "file": "Voices/char_010_chen_cn_026.mp3",
+          "sha256": "e54ba8478a6870c0d296156029f045dfbcefabf4c271745a12db0b64dd1eef89"
+        }
+      ],
+      "deploy": [
+        {
+          "title": "部署1",
+          "text": "行动。",
+          "original_file": "CN_023.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_010_chen/cn_023.mp3",
+          "file": "Voices/char_010_chen_cn_023.mp3",
+          "sha256": "69322708313d94929182e7a6f61d023ecd71a92b2792cbaca8a4c40869888366"
+        }
+      ],
+      "tactic": [
+        {
+          "title": "作战中3",
+          "text": "放下你的武器！",
+          "original_file": "CN_027.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_010_chen/cn_027.mp3",
+          "file": "Voices/char_010_chen_cn_027.mp3",
+          "sha256": "40d186f311c4ebf28b016e7fee7f02aa5e1fea8985b40e4618c44575565fad92"
+        }
+      ],
+      "command": [
+        {
+          "title": "部署2",
+          "text": "快速解决他们。",
+          "original_file": "CN_024.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_010_chen/cn_024.mp3",
+          "file": "Voices/char_010_chen_cn_024.mp3",
+          "sha256": "636d4a74e3a678ec8e3f697965b8d11219555d8929503227d3c1d1233eb29970"
+        }
+      ]
+    }
+  },
+  "kaleido": {
+    "operator": "镜匠",
+    "operator_id": "char_4169_caledo",
+    "page": "https://prts.wiki/w/%E9%95%9C%E5%8C%A0/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "language": "普通话",
+    "distribution": "private_test_only",
+    "clips": {
+      "select": [
+        {
+          "title": "选中干员1",
+          "text": "检查完毕，镜面没有水渍。",
+          "original_file": "CN_021.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4169_caledo/cn_021.mp3",
+          "file": "Voices/char_4169_caledo_cn_021.mp3",
+          "sha256": "3ea6ab29c01f4f39cf7f2783b8e09fc7e20f61a6ba825c97adb5ff8f3a139f2d"
+        },
+        {
+          "title": "选中干员2",
+          "text": "要不之后还是给盾牌多镀层膜吧……",
+          "original_file": "CN_022.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4169_caledo/cn_022.mp3",
+          "file": "Voices/char_4169_caledo_cn_022.mp3",
+          "sha256": "dc5dbdd3cc1d967ccf1f87cd20fcbea19272881049dc1cec0cbddba942182f02"
+        }
+      ],
+      "damage": [
+        {
+          "title": "作战中1",
+          "text": "好好看看你们自己的样子！",
+          "original_file": "CN_025.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4169_caledo/cn_025.mp3",
+          "file": "Voices/char_4169_caledo_cn_025.mp3",
+          "sha256": "cd20a91238b938136f9a6f59ee5dbd4d0bf6f4709f883f50c1a40d8b4ff60c73"
+        },
+        {
+          "title": "作战中2",
+          "text": "被反射的光刺到眼睛了？",
+          "original_file": "CN_026.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4169_caledo/cn_026.mp3",
+          "file": "Voices/char_4169_caledo_cn_026.mp3",
+          "sha256": "bc5970b4730261175c5fc80cfd2cf477c1426f8628d0a0127a478631dd042410"
+        }
+      ],
+      "deploy": [
+        {
+          "title": "部署1",
+          "text": "位置不错，让我试试光的反射角度。",
+          "original_file": "CN_023.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4169_caledo/cn_023.mp3",
+          "file": "Voices/char_4169_caledo_cn_023.mp3",
+          "sha256": "ff0e2a6ac40cd73d459c7ac8f5436622cbe44d2e25cf6afdf6dffc07b2ecf2c0"
+        }
+      ],
+      "tactic": [
+        {
+          "title": "作战中3",
+          "text": "灾难别想卷土重来！",
+          "original_file": "CN_027.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4169_caledo/cn_027.mp3",
+          "file": "Voices/char_4169_caledo_cn_027.mp3",
+          "sha256": "c839b4a38ba236b38023044d3b5a9cbe3f6262afc30ec562fc165e0708d58ba8"
+        }
+      ]
+    }
+  },
+  "folivo": {
+    "operator": "稀音",
+    "operator_id": "char_336_folivo",
+    "page": "https://prts.wiki/w/%E7%A8%80%E9%9F%B3/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "language": "普通话",
+    "distribution": "private_test_only",
+    "clips": {
+      "select": [
+        {
+          "title": "选中干员1",
+          "text": "“镜头为您效劳。”",
+          "original_file": "CN_021.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_336_folivo/cn_021.mp3",
+          "file": "Voices/char_336_folivo_cn_021.mp3",
+          "sha256": "814e0cedd2f9fd7c57c1044a373d56ee9bec0561f14948de0d81d8344b83bba1"
+        },
+        {
+          "title": "选中干员2",
+          "text": "在。",
+          "original_file": "CN_022.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_336_folivo/cn_022.mp3",
+          "file": "Voices/char_336_folivo_cn_022.mp3",
+          "sha256": "5780aa002af8d8eb0fd3c7426859388318021132ce4f517e6cdf38fc3d935c31"
+        }
+      ],
+      "damage": [
+        {
+          "title": "作战中1",
+          "text": "“拍摄——”",
+          "original_file": "CN_025.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_336_folivo/cn_025.mp3",
+          "file": "Voices/char_336_folivo_cn_025.mp3",
+          "sha256": "794eae5242bb733a323f876dc6982cec867d28576eda839e7230e9f15c48187c"
+        },
+        {
+          "title": "作战中2",
+          "text": "“曝光——”",
+          "original_file": "CN_026.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_336_folivo/cn_026.mp3",
+          "file": "Voices/char_336_folivo_cn_026.mp3",
+          "sha256": "8c2263978a8578c633487301c372df770b9caa0c5ab8e521f7db22cdc7df2b91"
+        }
+      ],
+      "deploy": [
+        {
+          "title": "部署1",
+          "text": "“开始摄像。”",
+          "original_file": "CN_023.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_336_folivo/cn_023.mp3",
+          "file": "Voices/char_336_folivo_cn_023.mp3",
+          "sha256": "9c8ec9f8b5286006628f936b84962af8ad04b426001570d854dd1233b5278afa"
+        }
+      ],
+      "tactic": [
+        {
+          "title": "作战中3",
+          "text": "“全景——”",
+          "original_file": "CN_027.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_336_folivo/cn_027.mp3",
+          "file": "Voices/char_336_folivo_cn_027.mp3",
+          "sha256": "bbc79aa5f2ed6c4317920bb8d5d4085e045e2f6bdf4e1c93c781d4b806c163cf"
+        }
+      ],
+      "command": [
+        {
+          "title": "作战中4",
+          "text": "“延时——”",
+          "original_file": "CN_028.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_336_folivo/cn_028.mp3",
+          "file": "Voices/char_336_folivo_cn_028.mp3",
+          "sha256": "330d5fa95f4460c3da47ee532db24da4efae2386682cbd841e2ae07f8d495953"
+        }
+      ]
+    }
+  },
+  "makiri": {
+    "operator": "松桐",
+    "operator_id": "char_4199_makiri",
+    "page": "https://prts.wiki/w/%E6%9D%BE%E6%A1%90/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "language": "普通话",
+    "distribution": "private_test_only",
+    "clips": {
+      "select": [
+        {
+          "title": "选中干员1",
+          "text": "有什么需要，这位客人？",
+          "original_file": "CN_021.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4199_makiri/cn_021.mp3",
+          "file": "Voices/char_4199_makiri_cn_021.mp3",
+          "sha256": "280fd4e58b4ae39db788b1a618f4d885da7c2b47207fafddf8e63b1a3662467a"
+        },
+        {
+          "title": "选中干员2",
+          "text": "不要强人所难啊，老板。",
+          "original_file": "CN_022.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4199_makiri/cn_022.mp3",
+          "file": "Voices/char_4199_makiri_cn_022.mp3",
+          "sha256": "c72245b5166ac9d66053c60e40464a37f8503b66a7b2edb031dc5c091062b440"
+        }
+      ],
+      "damage": [
+        {
+          "title": "作战中2",
+          "text": "来来！",
+          "original_file": "CN_026.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4199_makiri/cn_026.mp3",
+          "file": "Voices/char_4199_makiri_cn_026.mp3",
+          "sha256": "9463e54b16faae45e886035c5d6c338b93f5fa8d3ecf2d46b1bc78cb56adad72"
+        },
+        {
+          "title": "作战中4",
+          "text": "不识趣的可就不算客人了，我来“请”他们离开。",
+          "original_file": "CN_028.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4199_makiri/cn_028.mp3",
+          "file": "Voices/char_4199_makiri_cn_028.mp3",
+          "sha256": "589bbd8c49974112921916c3f914bdf2cc75d83aef0954c0631cc3190b7073e0"
+        }
+      ],
+      "deploy": [
+        {
+          "title": "部署1",
+          "text": "到我了？别急嘛，这手牌得慢慢打。",
+          "original_file": "CN_023.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4199_makiri/cn_023.mp3",
+          "file": "Voices/char_4199_makiri_cn_023.mp3",
+          "sha256": "b7bb469ae9cbd210d91da726caf93b2cbf2a5aa1f4696faa0e08cd91c524c026"
+        }
+      ],
+      "tactic": [
+        {
+          "title": "作战中3",
+          "text": "大家和和气气在这里对局，怎么总有人这般扫兴？",
+          "original_file": "CN_027.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4199_makiri/cn_027.mp3",
+          "file": "Voices/char_4199_makiri_cn_027.mp3",
+          "sha256": "83c33fc3fcfe548a3cc997360e609f202ff8d49cc4a2dfac0eb869556255712a"
+        }
+      ],
+      "command": [
+        {
+          "title": "作战中1",
+          "text": "一楼雅座，请。",
+          "original_file": "CN_025.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4199_makiri/cn_025.mp3",
+          "file": "Voices/char_4199_makiri_cn_025.mp3",
+          "sha256": "123cc5258b54ae3d732c53dedb6c2545cc44b3b95355d75f60ed08fd65ce62e8"
+        }
+      ]
+    }
+  },
+  "platinum": {
+    "operator": "白金",
+    "operator_id": "char_204_platnm",
+    "page": "https://prts.wiki/w/%E7%99%BD%E9%87%91/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "language": "普通话",
+    "distribution": "private_test_only",
+    "clips": {
+      "select": [
+        {
+          "title": "选中干员1",
+          "text": "请指示。",
+          "original_file": "CN_021.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_204_platnm/cn_021.mp3",
+          "file": "Voices/char_204_platnm_cn_021.mp3",
+          "sha256": "a24a7e7137c34855bb8e0a10e184a344aafd9650d9a982c92f79f67fbfa62e4e"
+        },
+        {
+          "title": "选中干员2",
+          "text": "目标是谁？",
+          "original_file": "CN_022.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_204_platnm/cn_022.mp3",
+          "file": "Voices/char_204_platnm_cn_022.mp3",
+          "sha256": "fa995e80818ffaa82e7e9c760827bd12068d0834d7c7312181226146f60c0a10"
+        }
+      ],
+      "damage": [
+        {
+          "title": "作战中1",
+          "text": "数一，碎足。",
+          "original_file": "CN_025.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_204_platnm/cn_025.mp3",
+          "file": "Voices/char_204_platnm_cn_025.mp3",
+          "sha256": "7f6bbf73afd70cb68fdbe4c0a9c76b661c39d82809caedc3c2cec547b10d1108"
+        },
+        {
+          "title": "作战中3",
+          "text": "数三，贯身——",
+          "original_file": "CN_027.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_204_platnm/cn_027.mp3",
+          "file": "Voices/char_204_platnm_cn_027.mp3",
+          "sha256": "1b6abaab4f0b0e460a833deafb3f1b2071433b2e0a32bb2e0c8a4d84464d8d2e"
+        }
+      ],
+      "deploy": [
+        {
+          "title": "部署1",
+          "text": "抹除开始。",
+          "original_file": "CN_023.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_204_platnm/cn_023.mp3",
+          "file": "Voices/char_204_platnm_cn_023.mp3",
+          "sha256": "2d993ed4de05d77ee9ff006f55dc4bd3b88fa179dd6f1271bfb38d3167c4258f"
+        }
+      ],
+      "command": [
+        {
+          "title": "作战中2",
+          "text": "数二，破甲。",
+          "original_file": "CN_026.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_204_platnm/cn_026.mp3",
+          "file": "Voices/char_204_platnm_cn_026.mp3",
+          "sha256": "c6468a12943f959f3db1df95a47597e8f7a3b62559152a2460dd4146f66ce6d0"
+        }
+      ]
+    }
+  },
+  "wayfarer": {
+    "operator": "旅骨",
+    "operator_id": "char_4232_hbound",
+    "page": "https://prts.wiki/w/%E6%97%85%E9%AA%A8/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "language": "普通话",
+    "distribution": "private_test_only",
+    "clips": {
+      "select": [
+        {
+          "title": "选中干员1",
+          "text": "我明白了……等等，能别挂断通讯吗？",
+          "original_file": "CN_021.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4232_hbound/cn_021.mp3",
+          "file": "Voices/char_4232_hbound_cn_021.mp3",
+          "sha256": "cb7bcce5928926ce6488a4313e04fb54783048ddea90605e9e71d31758cbcac3"
+        },
+        {
+          "title": "选中干员2",
+          "text": "别把他们打死了？哈哈……你太高看我了。",
+          "original_file": "CN_022.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4232_hbound/cn_022.mp3",
+          "file": "Voices/char_4232_hbound_cn_022.mp3",
+          "sha256": "1f76b3442d547749e94a55b6d9e5f1f9ff2553c384f0a9ff4e0038f4cd98e8f1"
+        }
+      ],
+      "damage": [
+        {
+          "title": "作战中1",
+          "text": "你们就非要把白的说成黑的吗！",
+          "original_file": "CN_025.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4232_hbound/cn_025.mp3",
+          "file": "Voices/char_4232_hbound_cn_025.mp3",
+          "sha256": "7e260f5827490e842b62d8e0f2639608e0f3313c4cf46e323bc1596bb2f698e0"
+        },
+        {
+          "title": "作战中4",
+          "text": "我说对不起了啊，我说过了啊！",
+          "original_file": "CN_028.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4232_hbound/cn_028.mp3",
+          "file": "Voices/char_4232_hbound_cn_028.mp3",
+          "sha256": "4716200de2c2b14d0e4c592ebc3cb2965473ef9c5a2034dd5c1257c2e05b463c"
+        }
+      ],
+      "deploy": [
+        {
+          "title": "部署1",
+          "text": "嗯。只要他们打不死我，我就会好好守住这里。",
+          "original_file": "CN_023.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4232_hbound/cn_023.mp3",
+          "file": "Voices/char_4232_hbound_cn_023.mp3",
+          "sha256": "100c3b3c1da304bdcdf726743bd762c93ea961a5cfad309f7efd7e4ebc43345b"
+        }
+      ],
+      "tactic": [
+        {
+          "title": "作战中2",
+          "text": "我到底！哪里！招惹到你们了！",
+          "original_file": "CN_026.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4232_hbound/cn_026.mp3",
+          "file": "Voices/char_4232_hbound_cn_026.mp3",
+          "sha256": "8d1d0b4e06626c8ab2e10e33753fa71c16222c4d6fa831a9af4081ece5436da1"
+        }
+      ]
+    }
+  },
+  "istina": {
+    "operator": "真理",
+    "operator_id": "char_195_glassb",
+    "page": "https://prts.wiki/w/%E7%9C%9F%E7%90%86/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "language": "普通话",
+    "distribution": "private_test_only",
+    "clips": {
+      "select": [
+        {
+          "title": "选中干员1",
+          "text": "博士，什么事？",
+          "original_file": "CN_021.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_195_glassb/cn_021.mp3",
+          "file": "Voices/char_195_glassb_cn_021.mp3",
+          "sha256": "58d9e478ae910c2f0973df6c7e7a2c2b201f01146f97f5151666df9601dc79d2"
+        },
+        {
+          "title": "选中干员2",
+          "text": "请说吧。",
+          "original_file": "CN_022.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_195_glassb/cn_022.mp3",
+          "file": "Voices/char_195_glassb_cn_022.mp3",
+          "sha256": "148af3309412658e5d015d66c7e93fc147afb2031dd2d7a96736d91096721c4c"
+        }
+      ],
+      "damage": [
+        {
+          "title": "作战中1",
+          "text": "来吧。",
+          "original_file": "CN_025.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_195_glassb/cn_025.mp3",
+          "file": "Voices/char_195_glassb_cn_025.mp3",
+          "sha256": "28a72ac3eeb79ecb77d53294c764966a4feffa0b4e289621d3e198eb16eea98f"
+        },
+        {
+          "title": "作战中3",
+          "text": "稍微慢一点。",
+          "original_file": "CN_027.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_195_glassb/cn_027.mp3",
+          "file": "Voices/char_195_glassb_cn_027.mp3",
+          "sha256": "65b131b258ae41246edb7fee08c301ebf91ccf0881ed6b6ece3bf1fb51967d50"
+        }
+      ],
+      "deploy": [
+        {
+          "title": "部署1",
+          "text": "真讨厌啊，战场。",
+          "original_file": "CN_023.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_195_glassb/cn_023.mp3",
+          "file": "Voices/char_195_glassb_cn_023.mp3",
+          "sha256": "ba067902dd8167e17a8131339d34d503bdc8ba9683bba258e667cbc1faf2a26e"
+        }
+      ],
+      "tactic": [
+        {
+          "title": "作战中4",
+          "text": "见识一下吧。",
+          "original_file": "CN_028.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_195_glassb/cn_028.mp3",
+          "file": "Voices/char_195_glassb_cn_028.mp3",
+          "sha256": "683e00ea665fa3bda02eb249dab70d56a5fa160541c0bbd4a612bfd227903cd4"
+        }
+      ]
+    }
+  },
+  "fengxu": {
+    "operator": "风絮",
+    "operator_id": "char_4222_taraxa",
+    "page": "https://prts.wiki/w/%E9%A3%8E%E7%B5%AE/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "language": "普通话",
+    "distribution": "private_test_only",
+    "clips": {
+      "select": [
+        {
+          "title": "选中干员1",
+          "text": "方子已备好。",
+          "original_file": "CN_021.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4222_taraxa/cn_021.mp3",
+          "file": "Voices/char_4222_taraxa_cn_021.mp3",
+          "sha256": "8146b801cdaeefb035c78a5c3842bca452c2486312b7cf3556321f22d9318ecd"
+        },
+        {
+          "title": "选中干员2",
+          "text": "医疗装置已就绪。",
+          "original_file": "CN_022.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4222_taraxa/cn_022.mp3",
+          "file": "Voices/char_4222_taraxa_cn_022.mp3",
+          "sha256": "99ea06fe319e4223e52b71d09fae297b76b79df776bdd03f9348618b71dcc8c0"
+        }
+      ],
+      "damage": [
+        {
+          "title": "作战中2",
+          "text": "医无常方，再添上一味如何！",
+          "original_file": "CN_026.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4222_taraxa/cn_026.mp3",
+          "file": "Voices/char_4222_taraxa_cn_026.mp3",
+          "sha256": "7a579a54350d3b35d0c531ee5252a8981c10002b5de189c60df124151280de2e"
+        },
+        {
+          "title": "作战中3",
+          "text": "事到如今……该换个给药方式了！",
+          "original_file": "CN_027.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4222_taraxa/cn_027.mp3",
+          "file": "Voices/char_4222_taraxa_cn_027.mp3",
+          "sha256": "ff5b42c6d94c528da2b4f7becce62301eed69171613eea96b5aada74455d17f2"
+        }
+      ],
+      "deploy": [
+        {
+          "title": "部署1",
+          "text": "这舌象，不好治啊。",
+          "original_file": "CN_023.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4222_taraxa/cn_023.mp3",
+          "file": "Voices/char_4222_taraxa_cn_023.mp3",
+          "sha256": "739ffc4cf502f34bdb16bb199fb63d7beb21d9176951d3a6f79441e21fca0c44"
+        }
+      ],
+      "tactic": [
+        {
+          "title": "作战中1",
+          "text": "病无常形，这情况……棘手。",
+          "original_file": "CN_025.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4222_taraxa/cn_025.mp3",
+          "file": "Voices/char_4222_taraxa_cn_025.mp3",
+          "sha256": "87803a5323c53c71f21b7b103f05d0b550e1feb078c3a7426b57b6a795c82051"
+        }
+      ],
+      "command": [
+        {
+          "title": "作战中4",
+          "text": "症状都看清了，放心，不会有纤毫差错。",
+          "original_file": "CN_028.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4222_taraxa/cn_028.mp3",
+          "file": "Voices/char_4222_taraxa_cn_028.mp3",
+          "sha256": "27e162de519438c7391a4f1c9a7ebebedbad0636658655deff589a95b62a8301"
+        }
+      ]
+    }
+  },
+  "yunji": {
+    "operator": "云迹",
+    "operator_id": "char_4165_ctrail",
+    "page": "https://prts.wiki/w/%E4%BA%91%E8%BF%B9/%E8%AF%AD%E9%9F%B3%E8%AE%B0%E5%BD%95",
+    "language": "普通话",
+    "distribution": "private_test_only",
+    "clips": {
+      "select": [
+        {
+          "title": "选中干员1",
+          "text": "动力单元与逃生装置检查完毕。",
+          "original_file": "CN_021.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4165_ctrail/cn_021.mp3",
+          "file": "Voices/char_4165_ctrail_cn_021.mp3",
+          "sha256": "280ec8455021819368e069fe217ae42d5fc3675c2e70bae45bb6fea5d9d7dbd7"
+        },
+        {
+          "title": "选中干员2",
+          "text": "飞行准备已就绪。",
+          "original_file": "CN_022.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4165_ctrail/cn_022.mp3",
+          "file": "Voices/char_4165_ctrail_cn_022.mp3",
+          "sha256": "d40c006239fb1089c66dc55b9c375cabe2659124fe5b88fbd00db2ab8a8e17d5"
+        }
+      ],
+      "damage": [
+        {
+          "title": "作战中1",
+          "text": "气流出现了扰动。",
+          "original_file": "CN_025.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4165_ctrail/cn_025.mp3",
+          "file": "Voices/char_4165_ctrail_cn_025.mp3",
+          "sha256": "5f467e7ed830c6032f807e7fe49be3944763328f94e5330e22511f2198d1d052"
+        },
+        {
+          "title": "作战中3",
+          "text": "准备好，我们要穿越积雨云了。",
+          "original_file": "CN_027.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4165_ctrail/cn_027.mp3",
+          "file": "Voices/char_4165_ctrail_cn_027.mp3",
+          "sha256": "2110612162d67fb6b9aee802a72fcb082d145147e0f449f0a87a84a2405d4647"
+        }
+      ],
+      "deploy": [
+        {
+          "title": "部署1",
+          "text": "气象稳定，视野良好。",
+          "original_file": "CN_023.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4165_ctrail/cn_023.mp3",
+          "file": "Voices/char_4165_ctrail_cn_023.mp3",
+          "sha256": "7d0db45ac286913cc0f1fed1ad8de99311ce65d9d9397c52b61de21ae2dc1329"
+        }
+      ],
+      "tactic": [
+        {
+          "title": "作战中2",
+          "text": "跟紧我，别掉队。",
+          "original_file": "CN_026.wav",
+          "source": "https://torappu.prts.wiki/assets/audio/voice_cn/char_4165_ctrail/cn_026.mp3",
+          "file": "Voices/char_4165_ctrail_cn_026.mp3",
+          "sha256": "ccdc193e405caf0eed001f2caabc59adeef849ad060216062117e25b5b6cd10c"
+        }
+      ]
+    }
+  }
+}

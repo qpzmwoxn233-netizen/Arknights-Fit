@@ -1,0 +1,122 @@
+extends SceneTree
+## Start a host and a guest in separate processes with the same interface and port.
+const Adapter := preload("res://Scripts/CoopLan.gd")
+var lan: Adapter
+var host := false
+var address := ""
+var port := 0
+var started := false
+var deployed := false
+var played := false
+var ended := false
+var saw_tail := false
+var reconnect_at := 0
+var rejoined := false
+var last_choice := -1
+
+func _initialize() -> void:
+	call_deferred("_run")
+
+func _run() -> void:
+	var args := OS.get_cmdline_user_args()
+	host = args[0] == "host"
+	address = args[1]
+	port = int(args[2])
+	lan = Adapter.new()
+	lan.name = "FifoPeer"
+	root.add_child(lan)
+	lan.notice.connect(func(message): print("NOTICE ", message))
+	var error := lan.host(address, port, "网络验收", "房主", 2, 0) if host else lan.join(address, port, "来宾")
+	if not error.is_empty():
+		_fail(error)
+		return
+	var deadline := Time.get_ticks_msec() + 22000
+	while Time.get_ticks_msec() < deadline:
+		await create_timer(0.06).timeout
+		if host:
+			_host_step()
+		else:
+			_guest_step()
+		var view := lan.view
+		if view.get("round", 0) == 2:
+			var expected_queue: bool = view.last_queue.map(func(item): return item.slot) == [1, 2]
+			if not expected_queue or (host and (not saw_tail or lan.session.enemy_rounds != 1)) or (not host and not rejoined):
+				_fail("FIFO order, enemy phase or reconnect state was incorrect")
+				return
+			print("LAN FIFO PASS ", "host" if host else "guest", " round=", view.round, " HP=", view.core_hp)
+			if host:
+				await create_timer(1.0).timeout
+			quit()
+			return
+	_fail("Timed out in " + str(lan.view.get("stage", lan.state)))
+
+func _host_step() -> void:
+	var session := lan.session
+	var view := lan.view
+	if not started and session.seats.size() == 2:
+		started = true
+		lan.send("start", {"level":0,"difficulty":"easy","seed":180})
+	if not deployed and view.get("stage") == "setup":
+		deployed = true
+		lan.send("deploy", {"keys":view.setup.slice(0, 2).map(func(unit): return unit.key)})
+	if view.get("stage") != "planning" or view.round != 1:
+		return
+	if not played:
+		var suit: String = session.game.frontline_roles()[0].def.suit
+		session.hands[1] = [{"id":900001,"rank":5,"suit":suit}]
+		session.hands[2] = [{"id":900002,"rank":6,"suit":suit}]
+		session.game.discard = [{"id":900003,"rank":5,"suit":suit}]
+		played = true
+		_send("play_card", {"card_id":900001})
+	if session.queue.size() == 2 and session._active_slot == 1:
+		saw_tail = true
+	if saw_tail and not ended:
+		ended = true
+		_send("end_play_phase")
+	if saw_tail:
+		_skip_owner_choice()
+
+func _guest_step() -> void:
+	if reconnect_at != 0 and not rejoined and lan.state == "disconnected" and Time.get_ticks_msec() >= reconnect_at:
+		var error := lan.join(address, port, "来宾", true)
+		if not error.is_empty():
+			_fail(error)
+	if lan.state != "connected":
+		return
+	var view := lan.view
+	if not view.has("battle"):
+		return
+	if reconnect_at != 0 and not rejoined:
+		rejoined = true
+		if not view.your_turn_ended:
+			_fail("Reconnect did not retain the player's end turn")
+	if view.stage != "planning" or view.round != 1:
+		return
+	if not played and view.battle.teammate_actor != "" and view.hand.any(func(card): return card.id == 900002):
+		if view.battle.pending != null or view.hand.any(func(card): return card.id == 900001):
+			_fail("Guest received the host's choice or hand")
+			return
+		played = true
+		_send("play_card", {"card_id":900002})
+	if played and not ended and view.queue_sequence == 2:
+		ended = true
+		_send("end_play_phase")
+	if ended and reconnect_at == 0 and view.your_turn_ended:
+		reconnect_at = Time.get_ticks_msec() + 900
+		lan.leave_for_reconnect()
+		return
+	if rejoined:
+		_skip_owner_choice()
+
+func _skip_owner_choice() -> void:
+	var view := lan.view
+	if last_choice != view.choice_revision and view.battle.pending != null and view.battle.pending.type == "action":
+		last_choice = view.choice_revision
+		_send("do_action", {"kind":"skip"})
+
+func _send(method: String, args: Dictionary = {}) -> void:
+	lan.send("battle_input", {"method":method, "args":args, "choice_revision":lan.view.get("choice_revision", 0)})
+
+func _fail(error: String) -> void:
+	printerr("LAN FIFO FAIL ", error)
+	quit(1)

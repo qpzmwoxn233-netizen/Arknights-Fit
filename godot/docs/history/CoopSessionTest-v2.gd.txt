@@ -1,0 +1,407 @@
+extends SceneTree
+
+const Session := preload("res://Scripts/CoopSession.gd")
+const Rules := preload("res://Scripts/CoopRules.gd")
+var checks := 0
+var failures := 0
+var _id := 0
+
+func _initialize() -> void:
+	call_deferred("_run")
+
+func ok(condition: bool, message: String) -> void:
+	checks += 1
+	if not condition:
+		failures += 1
+		printerr("FAIL ", message)
+
+func make(level: int, difficulty: String, seats: int, n: int, ai := false) -> Session:
+	var s := Session.new()
+	for i in seats:
+		ok(s.add_seat(i + 1, "席位%d" % (i + 1), ai), "add seat")
+	ok(s.start(level, difficulty, n), "start")
+	ok(s.deploy(s.game.setup_choices.slice(0,2).map(func(c): return c.key)), "deploy drawn candidates")
+	return s
+
+func packet(s: Session, method: String, args := {}) -> Dictionary:
+	_id += 1
+	return {"op":"battle_input", "method":method, "args":args, "round_id":s.game.round,
+		"choice_revision":s.choice_revision, "action_id":str(_id)}
+
+func input(s: Session, slot: int, method: String, args := {}) -> String:
+	return s.handle(slot, packet(s, method, args))
+
+func card(r: int, suit: String) -> Dictionary:
+	return Game.make_card({"r":r,"suit":suit})
+
+func play(s: Session, slot: int, c: Dictionary) -> String:
+	return input(s, slot, "play_card", {"card_id":c.id})
+
+func act(s: Session, slot: int, kind: String) -> String:
+	return input(s, slot, "do_action", {"kind":kind})
+
+func drain_round(s: Session) -> void:
+	var round_id := s.game.round
+	for _i in 350:
+		if s.stage == "over" or s.game.round != round_id:
+			return
+		s.advance()
+	ok(false, "round did not finish (%s, %s)" % [s.stage, s.blocked_reason])
+
+func queue_and_targets() -> void:
+	var s := make(0, "easy", 3, 180)
+	var g := s.game
+	var actor: Dictionary = g.frontline_roles()[0]
+	var suit: String = actor.def.suit
+	for unit in g.frontline_roles().slice(1):
+		unit.on_field = false
+	var target: Dictionary = g.spawn_enemy("slug", actor.pos)
+	target.hp = 1
+	target.shield = 0
+	var base := card(4, suit)
+	var a := card(5, suit)
+	var b := card(6, suit)
+	var c := card(6, "H" if suit != "H" else "D")
+	var secret := card(1, c.suit)
+	g.discard = [base]
+	s.hands[1] = [a]
+	s.hands[2] = [b, secret]
+	s.hands[3] = [c]
+	ok(s.handle(3, packet(s, "play_card", {"card_id":c.id})) != "" and s.hands[3] == [c], "a card must respond to the latest accepted top")
+	ok(play(s, 1, b) != "" and s.hands[2].size() == 2, "a seat cannot spend another player's card")
+	var play_a := packet(s, "play_card", {"card_id":a.id})
+	ok(s.handle(1, play_a) == "" and s.hands[1].is_empty() and s.projected_top().id == a.id, "first card spent immediately")
+	ok(s.handle(1, play_a) == "" and s.sequence == 1 and s.queue.size() == 1, "play retry returns original result")
+	s.advance()
+	var old_revision := s.choice_revision
+	ok(act(s, 1, "attack") == "" and g.pending.type == "attackTarget" and s.choice_revision > old_revision, "first player chooses attack and waits for a target")
+	ok(s.view(2).battle.pending == null and s.view(1).battle.pending.type == "attackTarget", "active choice is shown only to the owner")
+	ok(s.view(2).battle.teammate_actor == actor.key and s.view(2).battle.teammate_name == s.seats[1].name and s.view(1).battle.teammate_actor.is_empty(), "teammate locator is visible to the other seats")
+	ok(act(s, 2, "skip") != "" and int(target.hp) == 1, "other seats cannot operate the head")
+	ok(input(s, 1, "damage_enemy", {"enemy_uid":target.uid}) != "" and target.hp == 1, "methods outside the whitelist cannot mutate")
+	var stale := packet(s, "choose_attack_target", {"enemy_uid":target.uid})
+	stale.choice_revision = old_revision
+	ok(s.handle(1, stale) != "" and target.hp == 1, "stale choice revision rejected")
+	var play_b := packet(s, "play_card", {"card_id":b.id})
+	var play_c := packet(s, "play_card", {"card_id":c.id})
+	ok(s.handle(2, play_b) == "" and s.handle(3, play_c) == "", "two requests in one tick can chain suit then rank on projected top")
+	ok(s.queue.map(func(item): return item.sequence) == [1, 2, 3] and s.projected_top().id == c.id and g.discard.back().id == a.id,
+		"tail accepted while head waits; actual discard excludes pending reservations")
+	ok(not var_to_str(s.view(1)).contains(var_to_str(secret)) and s.view(1).battle.hand.is_empty() and s.view(2).battle.hand == [secret],
+		"each battle snapshot includes only its seat's private hand")
+	ok(input(s, 1, "end_play_phase") == "" and input(s, 2, "end_play_phase") == "", "players may end and finish accepted cards later")
+	ok(play(s, 2, secret) != "" and s.hands[2] == [secret], "ending before a new play prevents spending")
+	s.advance()
+	ok(s.enemy_rounds == 0 and s.queue.size() == 3, "end turns cannot bypass pending choices")
+	s.offline(1, 100)
+	ok(s.reconnect(1, 101) and s.view(1).your_turn_ended and s.view(1).battle.pending.type == "attackTarget", "reconnect restores ended status and exact pending choice")
+	ok(s.handle(1, play_a) == "" and s.sequence == 3, "reconnect does not replay accepted card")
+	var kill := packet(s, "choose_attack_target", {"enemy_uid":target.uid})
+	ok(s.handle(1, kill) == "" and s.handle(1, kill) == "" and not g.enemies.has(target), "head owner kills target exactly once")
+	s.advance()
+	ok(input(s, 2, "choose_attack_target", {"enemy_uid":target.uid}) != "", "second card cannot hit a defeated target")
+	ok(act(s, 2, "skip") == "", "second card resolves remaining legal dispatch while ended")
+	s.advance()
+	while s._active_slot != 0:
+		if not s._active_slot == 3 or not act(s, 3, "skip").is_empty():
+			break
+	ok(s.queue.is_empty() and g.discard.slice(-3).map(func(item): return item.id) == [a.id,b.id,c.id], "all accepted cards enter discard in FIFO order")
+	ok(s.view(2).battle.teammate_actor.is_empty(), "teammate locator clears after the head settles")
+	s.advance()
+	ok(s.enemy_rounds == 0, "third human must end independently")
+	ok(input(s, 3, "end_play_phase") == "", "third human ends")
+	drain_round(s)
+	ok(s.enemy_rounds == 1 and g.round == 2 and s.last_queue.map(func(item): return item.sequence) == [1,2,3], "enemy phase advances once after three settled plays")
+	ok(s.handle(1, kill) == "" and s.events.filter(func(e): return e.kind == "kill").size() == 1, "original action result replays after round changes")
+	var settled: Array = g.logs.filter(func(line): return String(line.text).contains("结算完成"))
+	ok(settled.size() == 3 and settled[0].text.contains("#1") and settled[2].text.contains("#3"), "battle log records FIFO settlement")
+
+func physical_cards(s: Session) -> Array:
+	var cards: Array = s.game.draw_deck + s.game.discard
+	for hand in s.hands.values():
+		cards.append_array(hand)
+	for item in s.queue:
+		if item.state == "已入队":
+			cards.append(item.card_data)
+	return cards
+
+func disconnect_and_conservation() -> void:
+	var s := make(0, "easy", 3, 41)
+	var g := s.game
+	var cards := physical_cards(s)
+	var initial_ids: Array = cards.map(func(c): return c.id)
+	initial_ids.sort()
+	ok(cards.size() == Game.build_deck().size() * 3 and cards.size() == initial_ids.reduce(func(ids, id): ids[id] = true; return ids, {}).size(), "each effective seat adds one stock deck with unique physical IDs")
+	ok(s.hands.values().all(func(hand): return hand.size() == Game.ROUND_DRAW), "each seat gets its own four-card round draw")
+	var guest_card: Dictionary = s.hands[2][0]
+	var actor: Dictionary = g.frontline_roles()[0]
+	actor.def = actor.def.duplicate()
+	actor.def.suit = guest_card.suit
+	g.discard[0].rank = guest_card.rank
+	ok(play(s, 2, guest_card) == "", "guest accepts card before disconnecting")
+	s.advance()
+	ok(s._active_slot == 2, "guest starts dispatch")
+	s.offline(2, 1000)
+	ok(input(s, 1, "end_play_phase") == "" and input(s, 3, "end_play_phase") == "", "connected teammates end individually")
+	s.advance()
+	ok(s.enemy_rounds == 0 and s.queue.size() == 1 and not s.tick_offline(1000 + Session.OFFLINE_MS - 1), "offline head remains reserved during grace")
+	ok(s.tick_offline(1000 + Session.OFFLINE_MS) and not s.seats.has(2), "expiry removes the seat")
+	s.advance()
+	drain_round(s)
+	cards = physical_cards(s)
+	var ids: Array = cards.map(func(c): return c.id)
+	ids.sort()
+	ok(ids == initial_ids, "timeout, abandoned reservation and next round conserve all original physical cards")
+	ok(s.enemy_rounds == 1 and not s.reconnect(2, 1000 + Session.OFFLINE_MS), "only formal removal unlocks the enemy phase")
+	var waiting := make(0, "easy", 2, 332)
+	waiting.offline(2, 0)
+	input(waiting, 1, "end_play_phase")
+	waiting.advance()
+	ok(waiting.enemy_rounds == 0 and waiting.queue.is_empty(), "offline unfinished seat alone also blocks turn advance")
+	waiting.tick_offline(Session.OFFLINE_MS)
+	drain_round(waiting)
+	ok(waiting.enemy_rounds == 1, "empty queue proceeds after seat expiry")
+
+func ai_uses_private_hand() -> void:
+	var s := make(0, "easy", 2, 41)
+	var g := s.game
+	s.seats[2].ai = true
+	var actor: Dictionary = g.frontline_roles()[0]
+	var enemy: Dictionary = g.spawn_enemy("slug", actor.pos)
+	enemy.hp = 1
+	enemy.shield = 0
+	var ai_card := card(6, actor.def.suit)
+	s.hands[1] = [card(5, "H")]
+	s.hands[2] = [ai_card]
+	g.discard = [card(4, ai_card.suit)]
+	var human_hand: Array = s.hands[1].duplicate()
+	input(s, 1, "end_play_phase")
+	s.advance()
+	ok(not g.enemies.has(enemy) and s.hands[2].is_empty() and s.hands[1] == human_hand, "AI uses its own card without touching human hand")
+	ok(not s.seats[2].ended and s.enemy_rounds == 0, "AI final card is resolved before automatic end")
+	drain_round(s)
+	ok(s.enemy_rounds == 1 and s.last_queue.size() == 1 and s.last_queue[0].slot == 2, "AI ends before exactly one enemy phase")
+
+func rewards_and_reshuffle() -> void:
+	var s := make(0, "easy", 2, 71)
+	var g := s.game
+	var actor: Dictionary = g.frontline_roles()[0]
+	for unit in g.frontline_roles().slice(1):
+		unit.on_field = false
+	var task := {"id":"coop-test-reward", "name":"测试奖励", "need":1, "progress":0,
+		"done":false, "reward":{"t":"ammo", "draw":2, "upgrade":2}}
+	g.room(int(actor.pos.y), int(actor.pos.x)).tasks.append(task)
+	var first := card(5, actor.def.suit)
+	var second := card(6, actor.def.suit)
+	var hidden := card(3, "D")
+	g.discard = [card(4, "C"), card(5, "C"), card(5, actor.def.suit)]
+	g.draw_deck = []
+	s.hands[1] = [first]
+	s.hands[2] = [second, hidden]
+	var before_ids := physical_cards(s).map(func(c): return c.id)
+	before_ids.sort()
+	ok(play(s, 1, first) == "", "reward card accepted")
+	s.advance()
+	ok(act(s, 1, "occupy") == "" and input(s, 1, "choose_occupy_task", {"task_id":task.id}) == "", "owner receives task reward")
+	ok(g.modal != null and g.modal.type == "upgrade" and s.view(1).battle.modal != null and s.view(2).battle.modal == null, "reward assignment stays with the head owner")
+	ok(s.view(2).battle.teammate_actor == actor.key, "teammate locator survives a reward modal without pending.char")
+	ok(s.hands[1].size() == 2 and s.hands[2] == [second, hidden], "shared reshuffle draws reward cards into owner hand only")
+	ok(play(s, 2, second) == "" and s.projected_top().id == second.id, "another seat may reserve a card during reward assignment")
+	ok(input(s, 2, "assign_upgrade", {"char_key":actor.key}) != "", "other seats cannot assign head owner's rewards")
+	ok(input(s, 1, "assign_upgrade", {"char_key":actor.key}) == "" and g.modal != null, "first upgrade choice advances while modal stays open")
+	ok(input(s, 1, "assign_upgrade", {"char_key":actor.key}) == "" and g.modal == null, "last upgrade closes modal")
+	s.advance()
+	ok(input(s, 2, "do_action", {"kind":"occupy"}) == "" or not game_has_task(g, task.id), "second card can use current legal actions")
+	ok(g.pending == null or g.pending.type != "occupyTarget" or input(s, 2, "choose_occupy_task", {"task_id":task.id}) != "", "completed task stays invalid")
+	if g.pending != null and g.pending.type != "action":
+		input(s, 2, "cancel")
+	if s._active_slot == 2:
+		act(s, 2, "skip")
+	var after_ids := physical_cards(s).map(func(c): return c.id)
+	after_ids.sort()
+	ok(before_ids == after_ids and task.done, "reward draws and reserved cards conserve entity IDs across reshuffle")
+	ok(not var_to_str(s.view(2)).contains(var_to_str(s.hands[1][0])), "reward hand is private after reshuffle")
+
+func game_has_task(g: Game, id: String) -> bool:
+	return g.rooms.any(func(room): return room.tasks.any(func(t): return t.id == id and g.task_available(t)))
+
+func discard_limits_and_banner() -> void:
+	var s := make(0, "easy", 2, 32)
+	var g := s.game
+	var actor: Dictionary = g.frontline_roles()[0]
+	var prior_number: int = g.presentation_event_seq
+	var ability: Dictionary = actor.def.abilities[0]
+	g.ability_activated.emit(actor, ability)
+	g._fx("move", actor)
+	ok(Session.VERSION == 2 and s.events[-2].kind == "ability_banner" and s.events[-2].ability_data == ability and s.events[-2].number == prior_number + 1 and s.events[-1].number == prior_number + 2, "ability banner has its own ordered presentation number and full ability data")
+	for _i in range(Game.HAND_LIMIT - s.hands[1].size() + 2):
+		var drawn = g.draw_card()
+		if drawn != null:
+			s.hands[1].append(drawn)
+	var ids := physical_cards(s).map(func(c): return c.id)
+	ids.sort()
+	ok(input(s, 1, "end_play_phase") == "" and input(s, 2, "end_play_phase") == "", "both players mark end individually")
+	s.advance()
+	ok(s.enemy_rounds == 0 and s.view(1).battle.phase == "discard" and s.view(2).battle.phase != "discard", "ended player with overflow sees only their private discard phase")
+	var discard_id: int = s.hands[1][0].id
+	var request := packet(s, "discard_card", {"card_id":discard_id})
+	ok(s.handle(2, request) != "", "other player cannot discard first player's card")
+	ok(s.handle(1, request) == "" and s.handle(1, request) == "" and s.hands[1].size() == Game.HAND_LIMIT + 1, "discard retry is idempotent")
+	ok(input(s, 1, "discard_card", {"card_id":s.hands[1][0].id}) == "" and s.hands[1].size() == Game.HAND_LIMIT, "owner chooses overflow discards")
+	var after := physical_cards(s).map(func(c): return c.id)
+	after.sort()
+	ok(ids == after, "overflow discards conserve entity IDs")
+	drain_round(s)
+	ok(s.enemy_rounds == 1, "overflow must finish before enemy starts once")
+
+func consecutive_plays_and_wild() -> void:
+	var s := make(0, "easy", 2, 54)
+	var g := s.game
+	var actor: Dictionary = g.frontline_roles()[0]
+	for unit in g.frontline_roles():
+		unit.on_field = false
+	var fang: Dictionary = g.char_by_key["fang"]
+	fang.on_field = true
+	fang.pos = actor.pos
+	fang._active["a1"] = true
+	var wild := card(5, "D")
+	var first := card(2, "C")
+	var tail := card(3, "C")
+	g.discard = [card(1, "C")]
+	s.hands[1] = [wild]
+	s.hands[2] = [first, tail]
+	ok(input(s, 1, "use_command", {"char_key":"fang","ability_key":"a1"}) == "" and g.pending.type == "wildPick", "Fang command waits for private card selection")
+	ok(play(s, 2, first) == "", "another seat can play while command choice waits")
+	ok(input(s, 1, "pick_wild_card", {"card_id":wild.id}) == "" and s.projected_top().usedAs == "C", "wild card accepts against projected top and reserves club response")
+	ok(play(s, 2, tail) == "" and s.queue.map(func(item): return item.card) == [first.id,wild.id,tail.id], "club response chains in FIFO order")
+	s.advance()
+	ok(act(s, 2, "skip") == "", "first seat's command does not reorder earlier accepted card")
+	s.advance()
+	while s._active_slot == 1 and g.pending != null and g.pending.type == "action":
+		if not act(s, 1, "skip").is_empty():
+			break
+	ok(g.discard.back().id == wild.id and g.discard.back().usedAs == "C", "wild card settles with physical suit and club metadata")
+	s.advance()
+	if s._active_slot == 2:
+		act(s, 2, "skip")
+	ok(s.queue.is_empty() and g.discard.back().id == tail.id, "tail card settles against authorized club projection")
+
+	var large := make(0, "easy", 2, 123)
+	var large_game := large.game
+	var suit: String = large_game.frontline_roles()[0].def.suit
+	large_game.discard = [card(6, suit)]
+	large.hands[1] = [card(5, suit), card(4, suit)]
+	large.hands[2] = []
+	for _i in 25:
+		large.hands[2].append(card(5, suit))
+	ok(play(large, 1, large.hands[1][0]) == "", "first card enters queue")
+	large.advance()
+	ok(play(large, 1, large.hands[1][0]) == "" and large_game.hand.is_empty(), "active player can reserve another card without duplicating its current private hand")
+	var all_accepted := true
+	while not large.hands[2].is_empty():
+		if not play(large, 2, large.hands[2][0]).is_empty():
+			all_accepted = false
+			break
+	ok(all_accepted and large.queue.size() == 27, "legal reservations are limited by physical cards instead of the obsolete plan count")
+
+func longmen_landing_task_sites() -> void:
+	var game := Game.new()
+	game.set_level(2,41)
+	var sites: Array = GameData.DATA.LEVELS["2"].landingSites
+	for landing in sites:
+		var start: Dictionary = game.room(int(landing.y),int(landing.x))
+		ok(not start.is_empty() and not start.get("locked",false), "random Longmen landing site is a live room")
+		for seats in range(1,5):
+			var entries: Array = Rules.tasks(2,seats,landing)
+			ok(entries.size() == seats - 1, "each landing site gets the configured number of relay tasks")
+			var ids := {}
+			for entry in entries:
+				var cell: Vector2i = entry.cell
+				var target: Dictionary = game.room(cell.y,cell.x)
+				ok(not target.is_empty() and not target.get("locked",false), "relay target exists at every random landing site")
+				ok(not ids.has(entry.task.id), "relay task IDs stay unique at every landing site")
+				ids[entry.task.id] = true
+				var target_pos := {"y":target.y,"x":target.x}
+				ok(game.distance(landing,target_pos) < Game.UNREACHABLE, "relay target is reachable from every random landing site")
+
+
+
+func scale_and_simulate() -> void:
+	for level in [0,1,2]:
+		for n in range(1,5):
+			for diff in (["easy"] if level == 0 else Game.DIFFICULTIES):
+				var rows := []
+				for run_seed in [11,23,41,59,83,101,120,211]:
+					var s := make(level,diff,n,run_seed,true)
+					var g := s.game
+					var solo := Game.new()
+					solo.set_level(level,run_seed,diff)
+					var added := g.rooms.reduce(func(total,r): return total + r.tasks.filter(func(t): return String(t.id).begins_with("coop_relay")).size(),0)
+					ok(added == n-1,"unique cooperative task count")
+					for entry in Rules.tasks(level,n,g.landing_pos):
+						var room: Dictionary = g.room(entry.cell.y,entry.cell.x)
+						ok(g.distance(g.recruit_room(),room) < Game.UNREACHABLE,"mission reachable")
+						# Exercise all occupations and a second attempt using the unchanged task engine.
+						var t: Dictionary = room.tasks.filter(func(task): return task.id == entry.task.id)[0]
+						var original: Dictionary = g.frontline_roles()[0].pos
+						var actor: Dictionary = g.frontline_roles()[0]
+						actor.pos = {"x":room.x,"y":room.y}
+						var hand_before := g.hand.size()
+						var upgrades_before := g.pending_upgrades.size()
+						var core_before := g.core_hp
+						g.core_hp = 5
+						for _i in int(t.need)+1:
+							g.occupy_task(actor,t.id)
+						ok(t.completed == 1 and t.done and g.hand.size() == hand_before + 1 and
+							g.pending_upgrades.size() == upgrades_before + 1 and g.core_hp == 9,
+							"cooperative supply heals, draws and grants one upgrade once")
+						g.core_hp = core_before
+						actor.pos = original
+					# Reward checks mutate the mission. Restart from the same seed before simulating.
+					if added > 0:
+						s = make(level,diff,n,run_seed,true)
+						g = s.game
+					for i in g.enemies.size():
+						var e: Dictionary = g.enemies[i]
+						var base: Dictionary = solo.enemies[i]
+						var delta := Rules.enemy_bonus(e.key,n)
+						ok(e.hp == base.hp+delta.x and e.atk == base.atk+delta.y and e.def.upgrade == base.def.upgrade+delta.z,"difficulty only adjusted by type")
+					var round_limit := 1 if level == 0 else 30
+					for _round in round_limit:
+						if s.stage == "over":
+							break
+						drain_round(s)
+					ok(s.stage == "over" or level == 0,"campaign reaches win/loss with stock engine")
+					ok(s.view().core_hp >= 0 and not (s.view().stage == "planning" and s.view().core_hp == 0),"no dead core/planning state")
+					var completed: int = g.logs.filter(func(entry): return String(entry.text).ends_with("完成！")).size()
+					rows.append({"seed":run_seed,"round":g.round,"result":"win" if g.level_won else ("loss" if g.game_over else "practice"),
+						"core":g.core_hp,"kills":g._rewarded_enemies.size(),
+						"tasks_done":completed,"enemies_left":g.enemies.size()})
+				print("SIM ",JSON.stringify({"level":level,"seats":n,"difficulty":diff,"runs":rows}))
+
+func replay() -> void:
+	var a := make(2,"normal",3,594,true)
+	var b := make(2,"normal",3,594,true)
+	for _i in 7:
+		ok(a.view() == b.view(), "identical seeded authority snapshot")
+		if a.stage == "over":
+			break
+		drain_round(a)
+		drain_round(b)
+		ok(a.events == b.events, "identical authoritative event stream")
+
+func _run() -> void:
+	queue_and_targets()
+	disconnect_and_conservation()
+	ai_uses_private_hand()
+	rewards_and_reshuffle()
+	discard_limits_and_banner()
+	consecutive_plays_and_wild()
+	longmen_landing_task_sites()
+	replay()
+	if not OS.get_cmdline_user_args().has("--core-only"):
+		scale_and_simulate()
+	print("CoopSession: %d checks, %d failed" % [checks,failures])
+
+
+	quit(int(failures > 0))

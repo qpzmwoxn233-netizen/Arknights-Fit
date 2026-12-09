@@ -1,0 +1,102 @@
+[
+  {
+    "no": 1,
+    "name": "一串钱伥",
+    "iconId": "rogue_5_relic_legacy_87"
+  },
+  {
+    "no": 2,
+    "name": "天师锦囊",
+    "iconId": "rogue_6_relic_fight_20"
+  },
+  {
+    "no": 3,
+    "name": "襁褓白泽",
+    "iconId": "rogue_6_start_5"
+  },
+  {
+    "no": 4,
+    "name": "桂花杯：识梅",
+    "iconId": "rogue_5_relic_legacy_120"
+  },
+  {
+    "no": 5,
+    "name": "桂花杯：方窥",
+    "iconId": "rogue_5_relic_legacy_120"
+  },
+  {
+    "no": 6,
+    "name": "桂花杯：桃染",
+    "iconId": "rogue_5_relic_legacy_120"
+  },
+  {
+    "no": 7,
+    "name": "桂花杯：墨黑",
+    "iconId": "rogue_5_relic_legacy_120"
+  },
+  {
+    "no": 8,
+    "name": "封神榜",
+    "iconId": null
+  },
+  {
+    "no": 9,
+    "name": "长明灯引",
+    "iconId": "rogue_5_relic_fight_7"
+  },
+  {
+    "no": 10,
+    "name": "留春",
+    "iconId": "rogue_5_relic_fight_16"
+  },
+  {
+    "no": 11,
+    "name": "叙拉古人的愤怒",
+    "iconId": "rogue_1_relic_q31"
+  },
+  {
+    "no": 12,
+    "name": "果脯",
+    "iconId": null
+  },
+  {
+    "no": 13,
+    "name": "复得之轮",
+    "iconId": "rogue_6_relic_cargo_5"
+  },
+  {
+    "no": 14,
+    "name": "悲伤的红",
+    "iconId": "rogue_6_relic_cargo_2"
+  },
+  {
+    "no": 15,
+    "name": "薄行囊",
+    "iconId": "rogue_6_relic_cargo_1"
+  },
+  {
+    "no": 16,
+    "name": "药枚",
+    "iconId": "rogue_2_relic_fight_129"
+  },
+  {
+    "no": 17,
+    "name": "剑锤",
+    "iconId": "rogue_1_relic_m04"
+  },
+  {
+    "no": 18,
+    "name": "古堡的子嗣",
+    "iconId": "rogue_1_relic_sp04"
+  },
+  {
+    "no": 19,
+    "name": "厄运火杆",
+    "iconId": "rogue_6_relic_cargo_11"
+  },
+  {
+    "no": 20,
+    "name": "璀璨悲泣",
+    "iconId": "rogue_1_relic_a28"
+  }
+]
